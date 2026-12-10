@@ -1,0 +1,19 @@
+skema,evaluasi,pasangan,selisih_b,lo95,hi95
+A,val,lstm − rf,-0.748,-1.379,-0.033
+A,val,lstm − xgb,-0.135,-0.786,0.594
+A,val,xgb − rf,-0.614,-0.878,-0.385
+A,uji,lstm − rf,-0.23,-1.525,1.199
+A,uji,lstm − xgb,1.016,-0.305,2.446
+A,uji,xgb − rf,-1.246,-1.516,-0.943
+B,val,lstm − rf,-0.774,-2.045,0.476
+B,val,lstm − xgb,-0.345,-1.446,0.774
+B,val,xgb − rf,-0.429,-1.51,0.568
+B,uji,lstm − rf,0.161,-0.954,1.169
+B,uji,lstm − xgb,0.329,-0.739,1.373
+B,uji,xgb − rf,-0.169,-0.868,0.526
+A+B,val,lstm − rf,-0.733,-1.915,0.397
+A+B,val,lstm − xgb,-0.242,-1.286,0.713
+A+B,val,xgb − rf,-0.491,-1.537,0.407
+A+B,uji,lstm − rf,0.082,-0.948,1.055
+A+B,uji,lstm − xgb,0.458,-0.534,1.392
+A+B,uji,xgb − rf,-0.377,-1.002,0.245

@@ -1,0 +1,22 @@
+# CAMS Radiation Service (CRS v4.6) — sumber data validasi eksternal (Pilihan B)
+# Dibaca notebook 02b_crs_download. Titik, elevasi, dan batas zenit diambil dari config.yaml.
+
+backend: ads              # soda (email akun SoDa, CRS_EMAIL di .env) | ads (Copernicus ADS, ~/.cdsapirc)
+time_step: 15min           # 15min → diagregasi sendiri per jam period-ending (seperti NSRDB di 03)
+months_per_request: 3     # kecilkan (mis. 3) bila request satu tahun ditolak/timeout
+pause_s: 3                 # jeda antar-request (batas harian layanan)
+
+# uji kelayakan: satu bulan yang juga ada di NSRDB, supaya bisa langsung dibandingkan
+feasibility: {start: "2020-01-01", end: "2020-01-31"}
+
+# cakupan Himawari di CRS mulai 2016-01-01; GFS 0,25° (GDEX d084001) mulai 2015-01-15
+years: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+overlap_years: [2016, 2017, 2018, 2019, 2020]    # tahun yang juga ada di NSRDB
+
+# jam valid bila jumlah sampel 15 menit ≥ min_valid_per_hour (3 dari 4 = maksimal satu hilang,
+# setara semangat aturan NSRDB ≥5/6 di notebook 03)
+min_valid_per_hour: 3
+
+# Integritas: selama spesifikasi varian CRS belum dibekukan (commit + decisions.md), notebook 02b
+# hanya menampilkan KETERSEDIAAN data untuk tahun > 2020, bukan statistik iradiasinya.
+spec_frozen: false

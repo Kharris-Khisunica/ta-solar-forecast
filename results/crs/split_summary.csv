@@ -1,0 +1,4 @@
+split,hari,baris,jam_siang,jam_valid_evaluasi
+test,1096,26304,12413,11780
+train,2192,52608,24823,23633
+val,365,8760,4133,3888

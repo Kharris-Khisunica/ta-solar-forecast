@@ -1,0 +1,15 @@
+split,model,selisih,ci_low,ci_high,n_hari
+val,pred_clim,44.177,33.662,55.31,159
+val,pred_persist,49.004,37.868,60.77,159
+val,pred_gfs_raw,57.407,44.385,69.375,159
+val,pred_mos,41.627,30.871,51.866,159
+val,pred_rf,52.568,42.491,62.41,159
+val,pred_xgb,56.003,45.725,65.892,159
+val,pred_lstm,59.842,49.803,69.134,159
+test,pred_clim,56.626,48.453,65.114,246
+test,pred_persist,49.402,40.58,58.69,246
+test,pred_gfs_raw,99.239,91.188,107.275,246
+test,pred_mos,57.698,49.345,65.887,246
+test,pred_rf,61.943,54.796,69.252,246
+test,pred_xgb,64.627,57.676,71.937,246
+test,pred_lstm,74.354,67.229,81.897,246

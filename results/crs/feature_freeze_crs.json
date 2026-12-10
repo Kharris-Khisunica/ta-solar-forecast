@@ -1,0 +1,81 @@
+{
+  "tanggal": "2026-11-30",
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "fitur": [
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "kc_same_hour_lag",
+    "same_hour_from_d2",
+    "kc_mean_d1_to_issue",
+    "kc_mean_d1_morning",
+    "kc_mean_d2",
+    "kc_at_issue",
+    "gfs_ghi_nwp",
+    "gfs_ghi_nwp_3x3",
+    "gfs_tcdc_atm",
+    "gfs_tcdc_low",
+    "gfs_tcdc_mid",
+    "gfs_tcdc_high",
+    "gfs_tcdc_atm_3x3",
+    "gfs_tmp_2m",
+    "gfs_rh_2m",
+    "gfs_pwat_atm1",
+    "gfs_cape_sfc",
+    "ghi_cs",
+    "ghi_extra",
+    "cos_zenith",
+    "kc_clim",
+    "gfs_kc_nwp",
+    "gfs_kc_nwp_3x3"
+  ],
+  "n_fitur": 27,
+  "fitur_dibuang": [
+    "temperature_at_issue",
+    "relative_humidity_at_issue",
+    "dew_point_at_issue",
+    "aerosol_optical_depth_at_issue"
+  ],
+  "md5_features_crs": "ebc950ff509319d36a098d5463c8e7af",
+  "k_max_by_zenith": {
+    "edges": [
+      0,
+      40,
+      60,
+      70,
+      75,
+      85
+    ],
+    "values": [
+      1.0487,
+      1.0767,
+      1.1463,
+      1.2133,
+      1.5118
+    ]
+  },
+  "split": {
+    "train": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "val": [
+      2022
+    ],
+    "test": [
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "gfs_grid": [
+    -7.0,
+    107.5
+  ],
+  "alignment_lag_best": 0
+}

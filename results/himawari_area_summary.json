@@ -1,0 +1,31 @@
+{
+  "label": "ANALISIS TAMBAHAN (pasca-hasil): validasi skala area Himawari",
+  "boxes": {
+    "a25": {
+      "lat_min": -7.0029464666196395,
+      "lat_max": -6.77685353338036,
+      "lon_min": 107.49689431084626,
+      "lon_max": 107.72310568915374
+    },
+    "gfs": {
+      "lat_min": -7.125,
+      "lat_max": -6.875,
+      "lon_min": 107.375,
+      "lon_max": 107.625
+    }
+  },
+  "n_pixels": {
+    "a25": 132,
+    "gfs": 156
+  },
+  "center_site": "3106737",
+  "delta_min": 1,
+  "years": [
+    2019,
+    2020
+  ],
+  "n_rows": {
+    "test": 3058,
+    "val": 2896
+  }
+}

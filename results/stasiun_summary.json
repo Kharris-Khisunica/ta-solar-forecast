@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "file": "cuaca_2019_2020_raw.csv",
+      "rows": 955417,
+      "first": "2019-01-19 00:23:13",
+      "last": "2020-11-19 00:00:10"
+    }
+  ],
+  "possibly_truncated_files": [],
+  "delta_min_stasiun": 0,
+  "scale_2019": 0.9174143018633089,
+  "jam_siang_valid_per_tahun": {
+    "2019": 1793,
+    "2020": 2695
+  },
+  "jam_over_kmax": 2,
+  "baris_bersama": {
+    "test": 2229,
+    "val": 1374
+  },
+  "periode_uji_tercakup": [
+    "2020-03-14 00:00:00",
+    "2020-11-14 00:00:00"
+  ]
+}

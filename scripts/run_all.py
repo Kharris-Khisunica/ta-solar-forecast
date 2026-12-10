@@ -56,7 +56,7 @@ def environment() -> dict:
     """Versi Python & paket terpasang dibanding requirements.txt (A5/A6)."""
     pins, mismatch = {}, {}
     req = ROOT / "requirements.txt"
-    for line in req.read_text().splitlines() if req.exists() else []:
+    for line in req.read_text(encoding="utf-8").splitlines() if req.exists() else []:
         m = re.match(r"^\s*([A-Za-z0-9_.\-]+)==([^\s#]+)", line)
         if m:
             pins[m.group(1)] = m.group(2)
@@ -93,7 +93,15 @@ def run_notebook(name: str, kernel: str | None, timeout: int | None) -> tuple[fl
     kw = {"timeout": timeout, "resources": {"metadata": {"path": str(NB_DIR)}}, "allow_errors": False}
     if kernel:
         kw["kernel_name"] = kernel
-    t0 = time.time()
+    n_code = sum(c.cell_type == "code" for c in nb.cells)
+    t0, seen = time.time(), {"i": 0}
+
+    def progress(cell, cell_index, **_):              # tampilkan sel yang sedang jalan → jelas tidak macet
+        if cell.cell_type == "code":
+            seen["i"] += 1
+            first = next((ln for ln in cell.source.splitlines() if ln.strip()), "")[:60]
+            print(f"   sel {seen['i']}/{n_code} ({time.time() - t0:.0f} dtk)  {first}", flush=True)
+    kw["on_cell_start"] = progress
     try:
         NotebookClient(nb, **kw).execute()
     finally:
@@ -141,6 +149,11 @@ def main():
     ap.add_argument("--first-run", action="store_true", help="07 belum punya predictions.parquet lama")
     args = ap.parse_args()
 
+    for stream in (sys.stdout, sys.stderr):           # Windows: konsol/file cp1252 gagal untuk ✓ ▶ ⚠
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     if sys.platform.startswith("win"):
         import asyncio
         asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
@@ -149,7 +162,7 @@ def main():
     if args.first_run:
         REQUIRED.pop("07", None)
     env = environment()
-    (RES / "environment.json").write_text(json.dumps(env, indent=2, ensure_ascii=False))
+    (RES / "environment.json").write_text(json.dumps(env, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Python {env['python']} | git {env['git_head'][:10]}{' (ada perubahan belum di-commit)' if env['git_dirty'] else ''}")
     if env["beda_dari_requirements"]:
         print("⚠ Paket berbeda dari requirements.txt (bukan penghenti, tapi catat):")
@@ -163,20 +176,26 @@ def main():
     for p in RES.glob("*.csv"):
         shutil.copy(p, snap / p.name)
         before[p.name] = {"md5": md5(p), "copy": snap / p.name}
-    cfg_before = (ROOT / "configs" / "config.yaml").read_text()
+    cfg_before = (ROOT / "configs" / "config.yaml").read_text(encoding="utf-8")
 
     log = {"mulai": time.strftime("%Y-%m-%d %H:%M:%S"), "notebook": [], "status": "berjalan"}
     for name in names:
         print(f"\n▶ {name} …", flush=True)
         try:
             dt, text = run_notebook(name, args.kernel, args.timeout)
+        except KeyboardInterrupt:
+            log["notebook"].append({"nama": name, "status": "DIHENTIKAN (Ctrl+C)"})
+            log["status"] = f"dihentikan manual di {name}"
+            print(f"✗ {name}: dihentikan manual. Output sel yang sudah jalan tersimpan di notebook;\n"
+                  f"  pulihkan dengan `git checkout -- notebooks/{name}.ipynb` bila tidak ingin menyimpannya.")
+            break
         except Exception as e:  # noqa: BLE001  CellExecutionError, DeadKernelError, …
             log["notebook"].append({"nama": name, "status": "ERROR", "pesan": str(e)[-2000:]})
             log["status"] = f"berhenti di {name} (error sel)"
             print(f"✗ {name}: error saat eksekusi — lihat notebook.\n{str(e)[-1500:]}")
             break
         problems = check(name, text)
-        if name.startswith("04") and (ROOT / "configs" / "config.yaml").read_text() != cfg_before:
+        if name.startswith("04") and (ROOT / "configs" / "config.yaml").read_text(encoding="utf-8") != cfg_before:
             problems.append("configs/config.yaml berubah setelah 04 — cek `git diff configs/config.yaml`")
         log["notebook"].append({"nama": name, "detik": round(dt), "status": "OK" if not problems else "GAGAL CEK",
                                 "masalah": problems})
@@ -190,7 +209,7 @@ def main():
 
     log["results_berubah"] = compare_results(before)
     log["selesai"] = time.strftime("%Y-%m-%d %H:%M:%S")
-    (RES / "run_all_log.json").write_text(json.dumps(log, indent=2, ensure_ascii=False))
+    (RES / "run_all_log.json").write_text(json.dumps(log, indent=2, ensure_ascii=False), encoding="utf-8")
     try:
         import report
         print("\nAngka kunci →", report.write_key_numbers().relative_to(ROOT))

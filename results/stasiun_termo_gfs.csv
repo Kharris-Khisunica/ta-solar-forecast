@@ -1,0 +1,3 @@
+variabel,n,MBE_gfs_minus_stasiun,RMSE,r
+gfs_tmp_2m,8901,-0.4309,1.8033,0.8437
+gfs_rh_2m,8901,-11.7689,14.6572,0.7907

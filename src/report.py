@@ -125,6 +125,12 @@ def post_analysis(res: Path = RES) -> dict:
     p = res / "post_faithfulness.csv"
     if p.exists():
         out["faithfulness_deletion"] = pd.read_csv(p).round(4).replace({np.nan: None}).to_dict("records")
+    p = res / "post_learning_curve_slope_diff.csv"
+    if p.exists():
+        out["kurva_belajar"] = {
+            "kemiringan_per_penggandaan": pd.read_csv(res / "post_learning_curve_slope.csv").replace({np.nan: None}).to_dict("records"),
+            "selisih_kemiringan": pd.read_csv(p).replace({np.nan: None}).to_dict("records"),
+            "proyeksi_2x_ekstrapolasi": pd.read_csv(res / "post_learning_curve_projection.csv", index_col=0).to_dict("index")}
     return out
 
 
@@ -142,5 +148,5 @@ def key_numbers(res: Path = RES) -> dict:
 
 def write_key_numbers(res: Path = RES) -> Path:
     out = res / "key_numbers.json"
-    out.write_text(json.dumps(key_numbers(res), indent=2, ensure_ascii=False))
+    out.write_text(json.dumps(key_numbers(res), indent=2, ensure_ascii=False), encoding="utf-8")   # Windows: cp1252 gagal untuk φ/Σ
     return out

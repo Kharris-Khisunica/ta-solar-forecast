@@ -25,8 +25,11 @@ import pandas as pd
 H = pd.Timedelta(hours=1)
 
 # Kode WMO standar + kode lokal NCEP (GFS menyimpan DSWRF sebagai 0/4/192)
+# GFS v16 (sejak 22-03-2021) menyimpan tutupan awan per lapisan sebagai LCDC/MCDC/HCDC (0/6/3, 0/6/4, 0/6/5) di
+# level lapisan awan yang sama, bukan lagi TCDC (0/6/1). Dipetakan ke nama "tcdc" agar hasilnya tetap
+# tcdc_low / tcdc_mid / tcdc_high (besaran sama: tutupan awan lapisan rendah/menengah/tinggi, %).
 PARAM_NAMES = {(0, 4, 7): "dswrf", (0, 4, 192): "dswrf", (0, 6, 1): "tcdc", (0, 0, 0): "tmp", (0, 1, 1): "rh",
-               (0, 1, 3): "pwat", (0, 7, 6): "cape"}
+               (0, 1, 3): "pwat", (0, 7, 6): "cape", (0, 6, 3): "tcdc", (0, 6, 4): "tcdc", (0, 6, 5): "tcdc"}
 LEVEL_NAMES = {1: "sfc", 10: "atm", 200: "atm1", 214: "low", 224: "mid", 234: "high", 211: "bl"}
 
 
@@ -174,10 +177,16 @@ def to_hourly(long: pd.DataFrame, ghi_cs: pd.Series, value_col: str = "v_point",
     other = hb[~hb["name"].str.startswith("dswrf")]
     if len(other):
         wide.append(other.pivot_table(index=["init", "label"], columns="name", values="value"))
-    inst = instant_to_hourly(long, value_col)
+    # GFS v16 (sejak 22-03-2021) juga menyimpan versi INSTAN untuk sebagian variabel rata-rata (mis. TCDC).
+    # Variabel yang punya versi rata-rata hanya diambil dari versi rata-ratanya (konsisten dengan 2016–2020).
+    avg_names = set(long.loc[long["step_type"] == "avg", "name"])
+    inst = instant_to_hourly(long[~((long["step_type"] == "instant") & long["name"].isin(avg_names))], value_col)
     if len(inst):
         wide.append(inst.pivot_table(index=["init", "label"], columns="name", values="value"))
     res = pd.concat(wide, axis=1).sort_index()
+    dup = res.columns[res.columns.duplicated()].tolist()
+    if dup:
+        raise ValueError(f"Kolom GFS ganda setelah penggabungan: {dup}")
     res.index = pd.MultiIndex.from_arrays([pd.to_datetime(res.index.get_level_values(0), utc=True),
                                            pd.to_datetime(res.index.get_level_values(1), utc=True)],
                                           names=["init", "label"])

@@ -1,0 +1,17 @@
+aturan,variabel,n,persen_baris
+R1 kode hilang,temp,0,0.0
+R1 kode hilang,dewpt,375818,39.33553551541946
+R1 kode hilang,rh,0,0.0
+R1 kode hilang,ghi,0,0.0
+R1 kode hilang,uv,0,0.0
+R2 baris pengisi (RH=0 & suhu 0 °C/0 °F),semua,375819,39.33564018186842
+R3 di luar rentang,temp,0,0.0
+R3 di luar rentang,dewpt,0,0.0
+R3 di luar rentang,rh,0,0.0
+R3 di luar rentang,uv,0,0.0
+R3 titik embun > suhu,dewpt,0,0.0
+R4 radiasi negatif,ghi,0,0.0
+R5 radiasi 0 di siang hari,ghi,1910,0.1999129175144649
+R6 hari tanpa radiasi siang,ghi,2,0.00020933289792090566
+R7 radiasi macet >= 30 menit,ghi,0,0.0
+R8 di atas batas BSRN,ghi,0,0.0

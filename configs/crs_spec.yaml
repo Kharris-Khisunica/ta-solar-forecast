@@ -1,0 +1,93 @@
+# SPESIFIKASI BEKU — varian CRS (validasi eksternal, Pilihan B)
+# Penjelasan lengkap: docs/spesifikasi_varian_crs.md
+# WAJIB di-commit SEBELUM statistik iradiasi tahun 2023–2025 dilihat. Setelah commit, berkas ini TIDAK diubah;
+# penyimpangan apa pun dicatat di decisions.md sebagai "PENYIMPANGAN SPEK CRS" beserta alasannya.
+
+versi: 1
+tanggal_ditetapkan: "2026-11-30"
+status: beku_setelah_commit
+
+data:
+  sumber_target: "CAMS Radiation Service v4.6 (ADS), 15 menit, UT — notebook 02b"
+  per_jam: "period-ending; valid bila >= 3 dari 4 sampel 15 menit"
+  clear_sky: "Ineichen (pvlib), dihitung di titik tengah interval CRS lalu dirata-rata per jam (pipeline CRS sendiri; tidak dicampur dengan NSRDB)"
+  kolom_hourly_untuk_features: {ghi: ghi, kc: kc, ghi_cs: ineichen_ghi, solar_zenith_angle: solar_zenith_angle,
+                                interp_frac: "1 - reliability_mean"}
+  mask_evaluasi: "zenit < 85 dan reliability_mean >= 5/6 (setara aturan NSRDB interp_frac <= 1/6) dan GHI ada"
+  nwp: "GFS 0,25 run 00 UTC, lead 18–39 jam, titik + 3x3 — pemrosesan identik dengan 06"
+  waktu_penerbitan: "12.00 WIB D-1; horizon 12–36 jam (sama dengan NSRDB)"
+
+split:
+  latih: [2016, 2017, 2018, 2019, 2020, 2021]
+  validasi: [2022]
+  uji: [2023, 2024, 2025]
+  latih_pendek: [2019, 2020, 2021]      # hanya untuk H2
+  refit_setelah_validasi: false          # sama dengan NSRDB (keputusan #9)
+
+fitur:
+  dasar: "31 fitur NSRDB (results/feature_freeze.json)"
+  dibuang: [temperature_at_issue, relative_humidity_at_issue, dew_point_at_issue, aerosol_optical_depth_at_issue]
+  alasan_dibuang: "tidak tersedia di CRS; dibuang, TIDAK diganti variabel lain"
+  jumlah: 27
+  dihitung_ulang_dari_latih_crs: [kc_clim, k_max_per_zenit, normalizer_lstm, mos]
+  k_max_per_zenit: {edges: [0, 40, 60, 70, 75, 85], aturan: "P99,9 k_c siang valid, latih 2016–2021 (prosedur T11)"}
+
+kelompok_xai:
+  urutan_a_priori: [nwp_radiasi, nwp_awan, klimatologi, lag_observasi, geometri_waktu, termodinamika]
+  catatan: "kelompok aerosol hilang (satu-satunya fiturnya dibuang); urutan relatif 6 kelompok lain TIDAK diubah dari apriori_order.yaml"
+
+model:
+  rf: {strategi: [satu_model, h_model]}
+  xgb: {strategi: [satu_model, h_model]}
+  lstm: {strategi: [seq2seq_mimo]}
+  target: kc
+  clipping: "[0, k_max(z) * GHI_cs], malam = 0"
+
+tuning:
+  metode: optuna
+  trial: {rf: 30, xgb: 30, lstm: 30, rf_h_model: 30, xgb_h_model: 30}
+  objektif: "RMSE GHI (W/m2) validasi 2022, mask evaluasi, seed 42"
+  ruang_cari: "sama dengan models.search_space / lstm.search_space"
+  h_model: "satu set hyperparameter bersama untuk semua jam; objektif = RMSE gabungan semua jam"
+  latih_pendek: "memakai hyperparameter hasil tuning latih panjang (tanpa tuning ulang)"
+
+ensemble:
+  seed: [42, 1, 2, 3, 4]
+  aturan: "rata-rata prediksi k_c kelima seed, lalu clipping"
+  prediksi_utama: ensemble          # seed tunggal 42 dilaporkan sebagai pembanding
+
+pemilihan_strategi_pohon:
+  aturan: "untuk RF dan XGB masing-masing, strategi (satu_model / h_model) dengan RMSE validasi 2022 (ensemble) lebih kecil menjadi konfigurasi UTAMA"
+  dipilih_sebelum_uji: true
+
+evaluasi_uji:
+  sekali_jalan: "metrik uji 2023–2025 dihitung satu kali; notebook memeriksa md5 berkas ini sama dengan yang tercatat di decisions.md"
+  metrik: [RMSE, MAE, MBE, R2, skill_vs_klimatologi, skill_vs_persistence, skill_vs_mos]
+  ci: "bootstrap per hari, 2000 ulangan"
+  stratifikasi: [tahun, jam, musim, kondisi_langit]
+  konsistensi_fisis: "persentase pelanggaran batas sebelum clipping, per model"
+  famili_dm_utama: "15 perbandingan seperti NSRDB (3 pasangan ML + 3 ML x 4 baseline), koreksi Holm"
+  famili_dm_sekunder: "h_model vs satu_model (RF, XGB) + latih pendek vs panjang (RF, XGB, LSTM): 5 perbandingan, Holm terpisah"
+  pembanding_nsrdb: "HANYA skill dan peringkat; RMSE absolut antar sumber tidak dibandingkan (distribusi k_c berbeda)"
+
+hipotesis:
+  H1_peringkat: "Deskriptif + DM: apakah RF/XGB tetap tidak kalah dari LSTM dan semua ML mengalahkan baseline (skill > 0, CI 95%)"
+  H2_jumlah_data: "Delta_m = RMSE_pendek − RMSE_panjang (uji). DIDUKUNG bila Delta_LSTM − Delta_RF > 0 DAN Delta_LSTM − Delta_XGB > 0 dengan CI 95% bootstrap per hari tidak memuat 0"
+  H3_strategi: "h_model vs satu_model per model pohon: DM (famili sekunder)"
+  H4_xai_replikasi: "rho Spearman peringkat 6 kelompok CRS-uji vs NSRDB-uji-2020 per model & metode (CI bootstrap), Jaccard top-3; rho vs a priori"
+  H5_fisis: "pelanggaran batas setelah clipping = 0; laporkan pelanggaran sebelum clipping"
+
+xai:
+  cakupan: penuh            # seperti 09
+  metode: [TreeSHAP, LIME_fitur, LIME_kelompok, Shapley_kelompok_eksak_rata2, Shapley_kelompok_eksak_distribusi, GradientExplainer_LSTM, faithfulness_deletion_insertion]
+  sampel: "200 jam siang valid uji, terstratifikasi musim x kondisi langit (X.stratified_sample, seed 42)"
+  ensemble: "atribusi = rata-rata atribusi per seed (linear untuk SHAP/Shapley/GE); LIME dijalankan pada fungsi prediksi ensemble"
+  h_model: "atribusi tiap sampel dari model jam sampel itu; fitur jam (konstan di dalam satu model) berkontribusi 0 — dicatat"
+
+implementasi:
+  notebook: ["11_crs_build: GFS 2016–2025 + fitur varian CRS (tidak menimpa berkas NSRDB)",
+             "12_crs_train: tuning + pelatihan + pemilihan strategi (hanya latih/validasi)",
+             "13_crs_test_xai: evaluasi uji sekali jalan + XAI"]
+  larangan: ["menimpa data/processed/features_all.parquet atau models/ milik NSRDB",
+             "melihat statistik iradiasi 2023–2025 sebelum 13 dijalankan"]
+  penyimpangan: "bug boleh diperbaiki; bila ditemukan setelah 13 dijalankan, hasil sebelum & sesudah perbaikan keduanya dilaporkan"

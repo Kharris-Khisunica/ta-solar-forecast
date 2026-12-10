@@ -164,3 +164,29 @@ def test_to_hourly_raises_clear_error_without_dswrf():
     long = gfs_style_avgs(TRUE_BLOCKS).assign(name="d0c4n999_sfc")
     with pytest.raises(ValueError, match="DSWRF tidak ditemukan"):
         G.to_hourly(long, pd.Series(dtype=float))
+
+
+def test_to_hourly_ignores_instant_copy_of_averaged_variable():
+    """GFS v16 (2021+) menyimpan TCDC versi rata-rata DAN instan; yang dipakai hanya versi rata-rata."""
+    sw = gfs_style_avgs(TRUE_BLOCKS)
+    cloud = sw.assign(name="tcdc_atm", v_point=50.0)
+    cloud_inst = pd.DataFrame([{"init": INIT, "name": "tcdc_atm", "step_type": "instant", "start_h": L, "end_h": L,
+                                "v_point": 99.0} for L in LEADS])
+    tmp = pd.DataFrame([{"init": INIT, "name": "tmp_2m", "step_type": "instant", "start_h": L, "end_h": L,
+                         "v_point": 300.0} for L in LEADS])
+    long = pd.concat([sw, cloud, cloud_inst, tmp], ignore_index=True)
+    labels = pd.date_range(INIT, periods=48, freq="h")
+    cs = pd.Series(500.0, index=labels)
+    out = G.to_hourly(long, cs)
+    assert not out.columns.duplicated().any()
+    assert (out["gfs_tcdc_atm"].dropna() == 50.0).all()          # nilai rata-rata, bukan instan (99)
+    assert "gfs_tmp_2m" in out                                     # variabel yang hanya instan tetap ada
+
+
+def test_gfs_v16_layer_cloud_codes_map_to_tcdc_names():
+    """LCDC/MCDC/HCDC (GFS v16) di lapisan awan rendah/menengah/tinggi → tcdc_low/mid/high, sama dengan TCDC lama."""
+    assert G.param_name(0, 6, 3, 214, 0) == G.param_name(0, 6, 1, 214, 0) == "tcdc_low"
+    assert G.param_name(0, 6, 4, 224, 0) == "tcdc_mid"
+    assert G.param_name(0, 6, 5, 234, 0) == "tcdc_high"
+    old_cache = pd.DataFrame({"name": ["d0c6n3_low", "d0c6n5_high"]})       # cache yang diekstrak sebelum pemetaan
+    assert G.normalize_names(old_cache)["name"].tolist() == ["tcdc_low", "tcdc_high"]

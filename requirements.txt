@@ -18,6 +18,7 @@ pyyaml==6.0.3
 python-dotenv==1.2.4
 requests==2.34.2
 gdex-api-client==2.0.8
+cdsapi>=0.7.7              # CRS lewat Copernicus ADS (notebook 02b); ikut memasang ecmwf-datastores-client
 pytest==9.2.0
 jupyter==1.1.1
 torch==2.15.0

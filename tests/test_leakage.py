@@ -77,6 +77,23 @@ def test_climatology_uses_train_years_only(hourly):
     assert np.allclose(t1["kc_clim"], t2["kc_clim"], equal_nan=True)
 
 
+def test_climatology_train_days_subset(hourly, table):
+    """10/B6: train_days = semua hari latih → identik; subset → hanya hari subset yang berpengaruh."""
+    zmax = CFG["physics"]["zenith_max_deg"]
+    all_days = table.loc[table["split"] == "train", "target_day"].unique()
+    t_all = F.add_climatology(table.copy(), hourly, [2016], zmax, train_days=all_days)
+    assert np.allclose(t_all["kc_clim"], table["kc_clim"], equal_nan=True)
+    first_half = pd.DatetimeIndex(all_days)[pd.DatetimeIndex(all_days).month <= 6]
+    h2 = hourly.copy()
+    wday, _ = F.wib_day_hour(h2.index)
+    h2.loc[(wday.month > 6) & (wday.year == 2016), "kc"] = 5.0   # ubah hari di LUAR subset secara ekstrem
+    t1 = F.add_climatology(table.copy(), hourly, [2016], zmax, train_days=first_half)
+    t2 = F.add_climatology(table.copy(), h2, [2016], zmax, train_days=first_half)
+    assert np.allclose(t1["kc_clim"], t2["kc_clim"], equal_nan=True)
+    assert t1.loc[t1["target_day"].dt.month <= 6, "kc_clim"].notna().any()
+    assert t1.loc[t1["target_day"].dt.month > 6, "kc_clim"].isna().all()   # bulan tanpa hari latih → NaN
+
+
 def test_split_by_target_day(table):
     assert set(table.loc[table["target_day"].dt.year == 2016, "split"]) == {"train"}
     assert set(table.loc[table["target_day"].dt.year == 2017, "split"]) == {"val"}

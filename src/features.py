@@ -116,11 +116,16 @@ def add_lag_features(df: pd.DataFrame, hourly: pd.DataFrame,
 
 
 def add_climatology(df: pd.DataFrame, hourly: pd.DataFrame, train_years, zenith_max: float,
-                    interp_max: float = 1 / 6) -> pd.DataFrame:
-    """k_c klimatologi (bulan × jam WIB) dari data latih saja → deterministik untuk semua baris."""
+                    interp_max: float = 1 / 6, train_days=None) -> pd.DataFrame:
+    """k_c klimatologi (bulan × jam WIB) dari data latih saja → deterministik untuk semua baris.
+
+    `train_days` (opsional): hanya hari WIB ini (di dalam `train_years`) yang dipakai —
+    untuk kurva belajar (10/B6), supaya klimatologi tidak memakai hari di luar subset latih."""
     wday, whour = wib_day_hour(hourly.index)
     ok = (hourly["solar_zenith_angle"] < zenith_max) & (hourly["interp_frac"] <= interp_max + 1e-9)
     ok &= pd.Series(wday.year, index=hourly.index).isin(train_years)
+    if train_days is not None:
+        ok &= pd.Series(wday, index=hourly.index).isin(pd.DatetimeIndex(train_days).tz_localize(None).normalize())
     tr = pd.DataFrame({"kc": hourly["kc"], "m": wday.month, "h": whour}, index=hourly.index)[ok.to_numpy()]
     clim = tr.groupby(["m", "h"])["kc"].mean()
     key = pd.MultiIndex.from_arrays([df["target_day"].dt.month, df["target_hour_wib"]])

@@ -1,0 +1,19 @@
+{
+  "backend": "ads",
+  "time_step": "15min",
+  "tahun": [
+    2016,
+    2025
+  ],
+  "potongan_ok": 37,
+  "potongan_total": 37,
+  "kelayakan": {
+    "format_kolom": true,
+    "baris_lengkap": true,
+    "selaras_lag0": true
+  },
+  "selaras_lag0": true,
+  "min_valid_per_hour": 3,
+  "spec_frozen": false,
+  "md5_manifest": "b9d413bc4854cce55d6d99edbe86b606"
+}
