@@ -1,0 +1,80 @@
+{
+  "tanggal": "2026-12-10",
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "md5_predictions_crs": "2af9724083e7ea21723d3dcfbe58a1cb",
+  "best_params": {
+    "rf_satu": {
+      "n_estimators": 250,
+      "max_depth": 29,
+      "min_samples_leaf": 22,
+      "max_features": 0.7190609389379257
+    },
+    "rf_h": {
+      "n_estimators": 450,
+      "max_depth": 25,
+      "min_samples_leaf": 30,
+      "max_features": 0.34165951355623786
+    },
+    "xgb_satu": {
+      "n_estimators": 200,
+      "learning_rate": 0.032916367083120394,
+      "max_depth": 3,
+      "subsample": 0.61322881708579,
+      "colsample_bytree": 0.8229105369050634,
+      "min_child_weight": 3.7202354691082116,
+      "reg_lambda": 0.8254571818447399
+    },
+    "xgb_h": {
+      "n_estimators": 200,
+      "learning_rate": 0.011309731440287789,
+      "max_depth": 3,
+      "subsample": 0.7241403011694838,
+      "colsample_bytree": 0.5610528039527231,
+      "min_child_weight": 2.1335093591071135,
+      "reg_lambda": 4.879084997325337
+    },
+    "lstm": {
+      "hidden": 32,
+      "layers": 1,
+      "dropout": 0.26456712752800154,
+      "lr": 0.0013726320730239972,
+      "weight_decay": 1.731820874442811e-05,
+      "batch": 32
+    }
+  },
+  "utama": {
+    "rf": "rf_h",
+    "xgb": "xgb_h",
+    "lstm": "lstm"
+  },
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "quick": false,
+  "kolom_prediksi": [
+    "pred_clim",
+    "pred_persist",
+    "pred_gfs_raw",
+    "pred_mos",
+    "pred_rf_satu",
+    "pred_rf_satu__s42",
+    "pred_rf_h",
+    "pred_rf_h__s42",
+    "pred_xgb_satu",
+    "pred_xgb_satu__s42",
+    "pred_xgb_h",
+    "pred_xgb_h__s42",
+    "pred_lstm",
+    "pred_lstm__s42",
+    "pred_rf",
+    "pred_xgb",
+    "pred_mos_pendek",
+    "pred_rf_pendek",
+    "pred_xgb_pendek",
+    "pred_lstm_pendek"
+  ]
+}

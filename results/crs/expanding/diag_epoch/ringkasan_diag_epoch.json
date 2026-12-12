@@ -1,0 +1,255 @@
+{
+  "waktu": "2026-12-12T16:09:24.308882+07:00",
+  "quick": false,
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "status": "diagnosis pasca-hasil; (2),(3) melihat data uji, (4) sah",
+  "N_FIX": 22,
+  "sumber_N_FIX": "replika notebook 12 (latih 2016–2021, val 2022)",
+  "nstar_nb12": {
+    "42": 22,
+    "1": 26,
+    "2": 14,
+    "3": 12,
+    "4": 29
+  },
+  "pilihan_sah": {
+    "2024": {
+      "n_4a": 44,
+      "n_4c": 12,
+      "n_4b": 44
+    },
+    "2023": {
+      "n_4a": 17,
+      "n_4c": 19,
+      "n_4b": 39
+    },
+    "2025": {
+      "n_4a": 57,
+      "n_4c": 8,
+      "n_4b": 57
+    },
+    "2026": {
+      "n_4a": 54,
+      "n_4c": 21,
+      "n_4b": 57
+    }
+  },
+  "cek_replika_W_m2": {
+    "2024": 0.0,
+    "2023": 0.0,
+    "2025": 0.0,
+    "2026": 0.0
+  },
+  "rmse": {
+    "2024|bek_pred_lstm": 144.05,
+    "2024|exp_pred_lstm": 148.05,
+    "2024|replika_nstar": 148.05,
+    "2024|DIAG_tetap_22": 147.3,
+    "2024|DIAG_ep5": 147.5,
+    "2024|DIAG_ep10": 147.86,
+    "2024|DIAG_ep20": 147.16,
+    "2024|DIAG_ep40": 146.29,
+    "2024|SAH_4a_n44": 145.1,
+    "2024|SAH_4c_n12": 148.44,
+    "2024|SAH_4b_n44": 145.1,
+    "2023|bek_pred_lstm": 141.64,
+    "2023|exp_pred_lstm": 144.31,
+    "2023|replika_nstar": 144.31,
+    "2023|DIAG_tetap_22": 143.4,
+    "2023|DIAG_ep5": 144.26,
+    "2023|DIAG_ep10": 145.58,
+    "2023|DIAG_ep20": 142.57,
+    "2023|DIAG_ep40": 142.04,
+    "2023|SAH_4a_n17": 143.23,
+    "2023|SAH_4c_n19": 143.74,
+    "2023|SAH_4b_n39": 142.16,
+    "2025|bek_pred_lstm": 156.57,
+    "2025|exp_pred_lstm": 157.31,
+    "2025|replika_nstar": 157.31,
+    "2025|DIAG_tetap_22": 157.04,
+    "2025|DIAG_ep5": 157.71,
+    "2025|DIAG_ep10": 157.68,
+    "2025|DIAG_ep20": 156.44,
+    "2025|DIAG_ep40": 155.21,
+    "2025|SAH_4a_n57": 154.02,
+    "2025|SAH_4c_n8": 157.53,
+    "2025|SAH_4b_n57": 154.02,
+    "2026|bek_pred_lstm": 136.6,
+    "2026|exp_pred_lstm": 134.2,
+    "2026|replika_nstar": 134.2,
+    "2026|DIAG_tetap_22": 134.24,
+    "2026|DIAG_ep5": 138.1,
+    "2026|DIAG_ep10": 136.21,
+    "2026|DIAG_ep20": 135.11,
+    "2026|DIAG_ep40": 133.14,
+    "2026|SAH_4a_n54": 132.85,
+    "2026|SAH_4c_n21": 134.66,
+    "2026|SAH_4b_n57": 132.88
+  },
+  "delta": {
+    "2024|replika_nstar|vs_beku": "+4.00 [+2.99; +5.02]",
+    "2024|replika_nstar|vs_exp_bagian2": "+0.00 [+0.00; +0.00]",
+    "2024|DIAG_tetap_22|vs_beku": "+3.25 [+2.31; +4.21]",
+    "2024|DIAG_tetap_22|vs_exp_bagian2": "-0.75 [-1.14; -0.37]",
+    "2024|DIAG_ep5|vs_beku": "+3.46 [+2.46; +4.45]",
+    "2024|DIAG_ep5|vs_exp_bagian2": "-0.55 [-1.12; +0.02]",
+    "2024|DIAG_ep10|vs_beku": "+3.81 [+2.86; +4.77]",
+    "2024|DIAG_ep10|vs_exp_bagian2": "-0.19 [-0.53; +0.16]",
+    "2024|DIAG_ep20|vs_beku": "+3.11 [+2.17; +4.05]",
+    "2024|DIAG_ep20|vs_exp_bagian2": "-0.89 [-1.30; -0.51]",
+    "2024|DIAG_ep40|vs_beku": "+2.25 [+1.07; +3.49]",
+    "2024|DIAG_ep40|vs_exp_bagian2": "-1.76 [-2.66; -0.86]",
+    "2024|SAH_4a_n44|vs_beku": "+1.05 [-0.17; +2.34]",
+    "2024|SAH_4a_n44|vs_exp_bagian2": "-2.95 [-4.06; -1.83]",
+    "2024|SAH_4c_n12|vs_beku": "+4.39 [+3.32; +5.47]",
+    "2024|SAH_4c_n12|vs_exp_bagian2": "+0.39 [+0.14; +0.66]",
+    "2024|SAH_4b_n44|vs_beku": "+1.05 [-0.17; +2.34]",
+    "2024|SAH_4b_n44|vs_exp_bagian2": "-2.95 [-4.06; -1.83]",
+    "2023|replika_nstar|vs_beku": "+2.66 [+1.50; +3.83]",
+    "2023|replika_nstar|vs_exp_bagian2": "+0.00 [+0.00; +0.00]",
+    "2023|DIAG_tetap_22|vs_beku": "+1.76 [+0.82; +2.70]",
+    "2023|DIAG_tetap_22|vs_exp_bagian2": "-0.91 [-1.35; -0.47]",
+    "2023|DIAG_ep5|vs_beku": "+2.62 [+1.35; +3.90]",
+    "2023|DIAG_ep5|vs_exp_bagian2": "-0.04 [-0.71; +0.62]",
+    "2023|DIAG_ep10|vs_beku": "+3.93 [+2.41; +5.45]",
+    "2023|DIAG_ep10|vs_exp_bagian2": "+1.27 [+0.74; +1.80]",
+    "2023|DIAG_ep20|vs_beku": "+0.93 [+0.20; +1.62]",
+    "2023|DIAG_ep20|vs_exp_bagian2": "-1.73 [-2.38; -1.08]",
+    "2023|DIAG_ep40|vs_beku": "+0.40 [-0.33; +1.13]",
+    "2023|DIAG_ep40|vs_exp_bagian2": "-2.26 [-3.29; -1.23]",
+    "2023|SAH_4a_n17|vs_beku": "+1.59 [+0.81; +2.42]",
+    "2023|SAH_4a_n17|vs_exp_bagian2": "-1.07 [-1.53; -0.60]",
+    "2023|SAH_4c_n19|vs_beku": "+2.10 [+1.09; +3.11]",
+    "2023|SAH_4c_n19|vs_exp_bagian2": "-0.57 [-0.82; -0.31]",
+    "2023|SAH_4b_n39|vs_beku": "+0.52 [-0.24; +1.32]",
+    "2023|SAH_4b_n39|vs_exp_bagian2": "-2.14 [-3.15; -1.14]",
+    "2025|replika_nstar|vs_beku": "+0.73 [-0.01; +1.52]",
+    "2025|replika_nstar|vs_exp_bagian2": "+0.00 [+0.00; +0.00]",
+    "2025|DIAG_tetap_22|vs_beku": "+0.47 [-0.28; +1.20]",
+    "2025|DIAG_tetap_22|vs_exp_bagian2": "-0.27 [-0.84; +0.31]",
+    "2025|DIAG_ep5|vs_beku": "+1.14 [+0.17; +2.13]",
+    "2025|DIAG_ep5|vs_exp_bagian2": "+0.40 [+0.02; +0.80]",
+    "2025|DIAG_ep10|vs_beku": "+1.11 [+0.37; +1.86]",
+    "2025|DIAG_ep10|vs_exp_bagian2": "+0.37 [+0.08; +0.67]",
+    "2025|DIAG_ep20|vs_beku": "-0.13 [-0.83; +0.56]",
+    "2025|DIAG_ep20|vs_exp_bagian2": "-0.86 [-1.40; -0.35]",
+    "2025|DIAG_ep40|vs_beku": "-1.36 [-2.31; -0.38]",
+    "2025|DIAG_ep40|vs_exp_bagian2": "-2.09 [-3.15; -1.09]",
+    "2025|SAH_4a_n57|vs_beku": "-2.55 [-4.10; -1.05]",
+    "2025|SAH_4a_n57|vs_exp_bagian2": "-3.29 [-5.01; -1.61]",
+    "2025|SAH_4c_n8|vs_beku": "+0.96 [+0.17; +1.78]",
+    "2025|SAH_4c_n8|vs_exp_bagian2": "+0.22 [-0.01; +0.46]",
+    "2025|SAH_4b_n57|vs_beku": "-2.55 [-4.10; -1.05]",
+    "2025|SAH_4b_n57|vs_exp_bagian2": "-3.29 [-5.01; -1.61]",
+    "2026|replika_nstar|vs_beku": "-2.40 [-3.31; -1.47]",
+    "2026|replika_nstar|vs_exp_bagian2": "+0.00 [+0.00; +0.00]",
+    "2026|DIAG_tetap_22|vs_beku": "-2.36 [-3.29; -1.43]",
+    "2026|DIAG_tetap_22|vs_exp_bagian2": "+0.04 [-0.40; +0.48]",
+    "2026|DIAG_ep5|vs_beku": "+1.51 [+0.47; +2.47]",
+    "2026|DIAG_ep5|vs_exp_bagian2": "+3.91 [+2.71; +5.14]",
+    "2026|DIAG_ep10|vs_beku": "-0.39 [-1.41; +0.56]",
+    "2026|DIAG_ep10|vs_exp_bagian2": "+2.02 [+1.10; +2.99]",
+    "2026|DIAG_ep20|vs_beku": "-1.49 [-2.32; -0.70]",
+    "2026|DIAG_ep20|vs_exp_bagian2": "+0.91 [+0.37; +1.45]",
+    "2026|DIAG_ep40|vs_beku": "-3.46 [-4.86; -2.07]",
+    "2026|DIAG_ep40|vs_exp_bagian2": "-1.06 [-1.75; -0.35]",
+    "2026|SAH_4a_n54|vs_beku": "-3.75 [-5.57; -1.89]",
+    "2026|SAH_4a_n54|vs_exp_bagian2": "-1.34 [-2.52; -0.08]",
+    "2026|SAH_4c_n21|vs_beku": "-1.94 [-2.83; -1.08]",
+    "2026|SAH_4c_n21|vs_exp_bagian2": "+0.46 [-0.01; +0.95]",
+    "2026|SAH_4b_n57|vs_beku": "-3.72 [-5.42; -1.96]",
+    "2026|SAH_4b_n57|vs_exp_bagian2": "-1.32 [-2.46; -0.12]"
+  },
+  "dm_sah_signifikan": [
+    {
+      "tahun": 2024,
+      "skema": "SAH_4a_n44",
+      "acuan": "exp_pred_lstm",
+      "DM": -4.544823399182226
+    },
+    {
+      "tahun": 2024,
+      "skema": "SAH_4c_n12",
+      "acuan": "bek_pred_lstm",
+      "DM": 5.626337503546638
+    },
+    {
+      "tahun": 2024,
+      "skema": "SAH_4b_n44",
+      "acuan": "exp_pred_lstm",
+      "DM": -4.544823399182226
+    },
+    {
+      "tahun": 2023,
+      "skema": "SAH_4a_n17",
+      "acuan": "bek_pred_lstm",
+      "DM": 3.7761654571321657
+    },
+    {
+      "tahun": 2023,
+      "skema": "SAH_4a_n17",
+      "acuan": "exp_pred_lstm",
+      "DM": -4.262145579310015
+    },
+    {
+      "tahun": 2023,
+      "skema": "SAH_4c_n19",
+      "acuan": "bek_pred_lstm",
+      "DM": 3.690959488599761
+    },
+    {
+      "tahun": 2023,
+      "skema": "SAH_4c_n19",
+      "acuan": "exp_pred_lstm",
+      "DM": -4.379659830356676
+    },
+    {
+      "tahun": 2023,
+      "skema": "SAH_4b_n39",
+      "acuan": "exp_pred_lstm",
+      "DM": -3.725437892681815
+    },
+    {
+      "tahun": 2025,
+      "skema": "SAH_4a_n57",
+      "acuan": "bek_pred_lstm",
+      "DM": -2.841000950662856
+    },
+    {
+      "tahun": 2025,
+      "skema": "SAH_4a_n57",
+      "acuan": "exp_pred_lstm",
+      "DM": -3.054886217649843
+    },
+    {
+      "tahun": 2025,
+      "skema": "SAH_4b_n57",
+      "acuan": "bek_pred_lstm",
+      "DM": -2.841000950662856
+    },
+    {
+      "tahun": 2025,
+      "skema": "SAH_4b_n57",
+      "acuan": "exp_pred_lstm",
+      "DM": -3.054886217649843
+    },
+    {
+      "tahun": 2026,
+      "skema": "SAH_4a_n54",
+      "acuan": "bek_pred_lstm",
+      "DM": -3.638843374670249
+    },
+    {
+      "tahun": 2026,
+      "skema": "SAH_4c_n21",
+      "acuan": "bek_pred_lstm",
+      "DM": -3.1694926985191016
+    },
+    {
+      "tahun": 2026,
+      "skema": "SAH_4b_n57",
+      "acuan": "bek_pred_lstm",
+      "DM": -3.9695473320821
+    }
+  ]
+}

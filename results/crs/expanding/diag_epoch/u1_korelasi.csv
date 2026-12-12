@@ -1,0 +1,4 @@
+pasangan,rho_gabungan,p_gabungan,rho_dalam_tahun,p_dalam_tahun
+n* vs Δ_RMSE,-0.3041,0.1924,-0.2241,0.3421
+n* vs RMSE_exp,-0.5585,0.0105,-0.2482,0.2913
+n* vs MBE_exp,0.216,0.3603,0.0376,0.8749

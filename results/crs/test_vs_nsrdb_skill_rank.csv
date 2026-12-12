@@ -1,0 +1,4 @@
+model,peringkat_RMSE_ML_NSRDB,peringkat_RMSE_ML_CRS,skill_vs_clim_NSRDB,skill_vs_clim_CRS,skill_vs_persist_NSRDB,skill_vs_persist_CRS,skill_vs_gfs_raw_NSRDB,skill_vs_gfs_raw_CRS,skill_vs_mos_NSRDB,skill_vs_mos_CRS
+rf,1,3,0.065,0.1047,0.3208,0.2669,0.3391,0.2593,0.0732,0.1031
+xgb,2,2,0.0584,0.1082,0.316,0.2697,0.3344,0.2622,0.0667,0.1065
+lstm,3,1,0.0406,0.1208,0.3031,0.2801,0.3218,0.2726,0.0489,0.1192

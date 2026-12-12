@@ -1,0 +1,9 @@
+,sebelum_clip_siang_%,sebelum_clip_semua_jam_%,setelah_clip_semua_jam_%
+rf_satu,0.0,0.0,0.0
+rf_h,0.0,0.0,0.0
+xgb_satu,0.0,0.0,0.0
+xgb_h,0.0,0.0,0.0
+lstm,0.0,0.0,0.0
+rf_pendek,0.0,0.0,0.0
+xgb_pendek,0.0,0.0,0.0
+lstm_pendek,0.137,0.0646,0.0

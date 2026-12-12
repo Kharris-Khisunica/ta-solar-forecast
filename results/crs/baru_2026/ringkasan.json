@@ -1,0 +1,71 @@
+{
+  "waktu_run": "2026-12-11T22:26:42.190121+07:00",
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "quick": false,
+  "periode": [
+    "2026-01-01",
+    "2026-12-08"
+  ],
+  "hari": 342,
+  "jam_valid": 3555,
+  "RMSE": {
+    "pred_clim": 158.31,
+    "pred_persist": 186.34,
+    "pred_gfs_raw": 194.62,
+    "pred_mos": 160.95,
+    "pred_rf": 139.46,
+    "pred_xgb": 138.46,
+    "pred_lstm": 136.6
+  },
+  "MBE": {
+    "pred_clim": -45.49,
+    "pred_persist": -2.22,
+    "pred_gfs_raw": 42.07,
+    "pred_mos": -49.39,
+    "pred_rf": -30.11,
+    "pred_xgb": -31.49,
+    "pred_lstm": -13.59
+  },
+  "R2": {
+    "pred_clim": 0.659,
+    "pred_persist": 0.5275,
+    "pred_gfs_raw": 0.4846,
+    "pred_mos": 0.6475,
+    "pred_rf": 0.7354,
+    "pred_xgb": 0.7391,
+    "pred_lstm": 0.7461
+  },
+  "skill_positif_CI": {
+    "skill_pred_rf_vs_pred_clim": true,
+    "skill_pred_rf_vs_pred_persist": true,
+    "skill_pred_rf_vs_pred_gfs_raw": true,
+    "skill_pred_rf_vs_pred_mos": true,
+    "skill_pred_xgb_vs_pred_clim": true,
+    "skill_pred_xgb_vs_pred_persist": true,
+    "skill_pred_xgb_vs_pred_gfs_raw": true,
+    "skill_pred_xgb_vs_pred_mos": true,
+    "skill_pred_lstm_vs_pred_clim": true,
+    "skill_pred_lstm_vs_pred_persist": true,
+    "skill_pred_lstm_vs_pred_gfs_raw": true,
+    "skill_pred_lstm_vs_pred_mos": true
+  },
+  "parameter_gfs_hilang": [],
+  "fitur_nan_ditambah": [],
+  "grid_sama": true,
+  "fitur_bergeser": [],
+  "reproduksi_ok": true,
+  "utama": {
+    "rf": "rf_h",
+    "xgb": "xgb_h",
+    "lstm": "lstm"
+  },
+  "stasiun": {
+    "pred_clim": 190.8,
+    "pred_persist": 261.6,
+    "pred_gfs_raw": 328.4,
+    "pred_mos": 207.2,
+    "pred_rf": 203.7,
+    "pred_xgb": 204.8,
+    "pred_lstm": 211.3
+  }
+}

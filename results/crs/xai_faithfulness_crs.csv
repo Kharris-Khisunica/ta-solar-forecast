@@ -1,0 +1,35 @@
+model,operator_hapus,metode,deletion_AUC,insertion_AUC,deletion_AUC_norm,insertion_AUC_norm,deletion_vs_acak,insertion_vs_acak,keuntungan_kandang
+xgb,rata-rata,acak (pembanding),0.06643,0.06649,0.54821,0.54869,,,
+xgb,rata-rata,TreeSHAP (fitur→kelompok),0.09763,0.03382,0.80566,0.27911,0.0312,-0.03267,False
+xgb,rata-rata,LIME fitur (→kelompok),0.09636,0.03453,0.7952,0.28494,0.02993,-0.03196,False
+xgb,rata-rata,Shapley kelompok (rata-rata),0.10397,0.02462,0.85794,0.20313,0.03753,-0.04188,True
+xgb,rata-rata,Shapley kelompok (distribusi),0.09806,0.03347,0.80922,0.27622,0.03163,-0.03302,False
+xgb,rata-rata,LIME kelompok,0.10361,0.02457,0.85501,0.20279,0.03718,-0.04192,False
+xgb,distribusi,acak (pembanding),0.06225,0.06233,0.55019,0.55089,,,
+xgb,distribusi,TreeSHAP (fitur→kelompok),0.09373,0.02714,0.82836,0.23989,0.03148,-0.03519,False
+xgb,distribusi,LIME fitur (→kelompok),0.09163,0.03072,0.80979,0.27151,0.02937,-0.03161,False
+xgb,distribusi,Shapley kelompok (rata-rata),0.09045,0.03256,0.79941,0.28773,0.0282,-0.02978,False
+xgb,distribusi,Shapley kelompok (distribusi),0.09669,0.02475,0.85455,0.21876,0.03444,-0.03758,True
+xgb,distribusi,LIME kelompok,0.09045,0.03249,0.7994,0.28713,0.0282,-0.02985,False
+rf,rata-rata,acak (pembanding),0.07725,0.07668,0.56455,0.56037,,,
+rf,rata-rata,TreeSHAP (fitur→kelompok),0.10933,0.04175,0.79901,0.30512,0.03208,-0.03493,False
+rf,rata-rata,LIME fitur (→kelompok),0.10855,0.04235,0.79329,0.30951,0.0313,-0.03433,False
+rf,rata-rata,Shapley kelompok (rata-rata),0.11908,0.03022,0.87025,0.22083,0.04183,-0.04646,True
+rf,rata-rata,Shapley kelompok (distribusi),0.1104,0.04139,0.80685,0.30248,0.03315,-0.03529,False
+rf,rata-rata,LIME kelompok,0.1191,0.02985,0.87041,0.21815,0.04185,-0.04683,False
+rf,distribusi,acak (pembanding),0.07148,0.07135,0.56164,0.56065,,,
+rf,distribusi,TreeSHAP (fitur→kelompok),0.10617,0.03191,0.83425,0.25075,0.03469,-0.03944,False
+rf,distribusi,LIME fitur (→kelompok),0.10398,0.03625,0.81698,0.2848,0.0325,-0.03511,False
+rf,distribusi,Shapley kelompok (rata-rata),0.10053,0.03972,0.78993,0.31208,0.02905,-0.03164,False
+rf,distribusi,Shapley kelompok (distribusi),0.10848,0.02969,0.85239,0.2333,0.037,-0.04166,True
+rf,distribusi,LIME kelompok,0.10077,0.03968,0.79177,0.31179,0.02929,-0.03167,False
+lstm,rata-rata,acak (pembanding),0.09275,0.09295,0.53065,0.53184,,,
+lstm,rata-rata,Shapley kelompok (rata-rata),0.14241,0.04072,0.81483,0.23296,0.04967,-0.05224,True
+lstm,rata-rata,Shapley kelompok (distribusi),0.13793,0.05315,0.78916,0.3041,0.04518,-0.0398,False
+lstm,rata-rata,LIME kelompok,0.14134,0.04017,0.80868,0.22986,0.04859,-0.05278,False
+lstm,rata-rata,GradientExplainer (|Σφ| kelompok),0.13867,0.05256,0.79341,0.30073,0.04593,-0.04039,False
+lstm,distribusi,acak (pembanding),0.07322,0.07378,0.57739,0.58177,,,
+lstm,distribusi,Shapley kelompok (rata-rata),0.11301,0.0394,0.89115,0.31065,0.03979,-0.03438,False
+lstm,distribusi,Shapley kelompok (distribusi),0.11683,0.02369,0.92122,0.18676,0.0436,-0.05009,True
+lstm,distribusi,LIME kelompok,0.11314,0.03899,0.89217,0.30743,0.03992,-0.03479,False
+lstm,distribusi,GradientExplainer (|Σφ| kelompok),0.11589,0.02506,0.91385,0.1976,0.04267,-0.04872,False

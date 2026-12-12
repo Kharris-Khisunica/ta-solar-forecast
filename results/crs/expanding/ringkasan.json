@@ -1,0 +1,92 @@
+{
+  "waktu": "2026-12-12T13:36:22.556527+07:00",
+  "quick": false,
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "status": "analisis tambahan pasca-hasil (uji 2023–2025 dibuka di nb 13, 2026 di nb 17)",
+  "jendela": {
+    "2023": "latih 2016–2022",
+    "2024": "latih 2016–2023",
+    "2025": "latih 2016–2024",
+    "2026": "latih 2016–2025"
+  },
+  "delta_rmse": {
+    "2023|rf": -1.1,
+    "2023|xgb": -0.66,
+    "2023|lstm": 2.66,
+    "2024|rf": -2.27,
+    "2024|xgb": -2.06,
+    "2024|lstm": 4.0,
+    "2025|rf": -4.34,
+    "2025|xgb": -3.44,
+    "2025|lstm": 0.73,
+    "2026|rf": -4.12,
+    "2026|xgb": -3.21,
+    "2026|lstm": -2.4
+  },
+  "delta_ci_tanpa_0": {
+    "2023|rf": true,
+    "2023|xgb": true,
+    "2023|lstm": true,
+    "2024|rf": true,
+    "2024|xgb": true,
+    "2024|lstm": true,
+    "2025|rf": true,
+    "2025|xgb": true,
+    "2025|lstm": false,
+    "2026|rf": true,
+    "2026|xgb": true,
+    "2026|lstm": true
+  },
+  "dm_signifikan": [
+    {
+      "tahun": 2023,
+      "model": "rf",
+      "DM": -2.9916530139785427
+    },
+    {
+      "tahun": 2023,
+      "model": "lstm",
+      "DM": 4.239841391884677
+    },
+    {
+      "tahun": 2024,
+      "model": "rf",
+      "DM": -4.3066569029971316
+    },
+    {
+      "tahun": 2024,
+      "model": "xgb",
+      "DM": -4.286778497151763
+    },
+    {
+      "tahun": 2024,
+      "model": "lstm",
+      "DM": 5.677997392875211
+    },
+    {
+      "tahun": 2025,
+      "model": "rf",
+      "DM": -5.5090695182728915
+    },
+    {
+      "tahun": 2025,
+      "model": "xgb",
+      "DM": -4.897253620384709
+    },
+    {
+      "tahun": 2026,
+      "model": "rf",
+      "DM": -3.976155231347584
+    },
+    {
+      "tahun": 2026,
+      "model": "xgb",
+      "DM": -3.9563561554230313
+    },
+    {
+      "tahun": 2026,
+      "model": "lstm",
+      "DM": -3.9610297331471345
+    }
+  ]
+}

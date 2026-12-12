@@ -1,0 +1,25 @@
+tahun,skema,acuan,n_hari,mean_diff,DM,p,p_holm,signifikansi
+2024,SAH_4a_n44,bek_pred_lstm,366,279.66477,1.15955,0.24623,0.66978,tidak signifikan
+2024,SAH_4a_n44,exp_pred_lstm,366,-885.17931,-4.54482,1e-05,7e-05,***
+2024,SAH_4c_n12,bek_pred_lstm,366,1271.14629,5.62634,0.0,0.0,***
+2024,SAH_4c_n12,exp_pred_lstm,366,106.30222,1.85838,0.06311,0.18934,tidak signifikan
+2024,SAH_4b_n44,bek_pred_lstm,366,279.66477,1.15955,0.24623,0.66978,tidak signifikan
+2024,SAH_4b_n44,exp_pred_lstm,366,-885.17931,-4.54482,1e-05,7e-05,***
+2023,SAH_4a_n17,bek_pred_lstm,365,452.87783,3.77617,0.00016,0.00159,**
+2023,SAH_4a_n17,exp_pred_lstm,365,-302.84593,-4.26215,2e-05,0.00018,***
+2023,SAH_4c_n19,bek_pred_lstm,365,594.79367,3.69096,0.00022,0.00201,**
+2023,SAH_4c_n19,exp_pred_lstm,365,-160.93009,-4.37966,1e-05,0.00012,***
+2023,SAH_4b_n39,bek_pred_lstm,365,154.33694,1.2179,0.22326,0.66978,tidak signifikan
+2023,SAH_4b_n39,exp_pred_lstm,365,-601.38682,-3.72544,0.00019,0.00156,**
+2025,SAH_4a_n57,bek_pred_lstm,365,-750.52383,-2.841,0.0045,0.02698,*
+2025,SAH_4a_n57,exp_pred_lstm,365,-967.92761,-3.05489,0.00225,0.01576,*
+2025,SAH_4c_n8,bek_pred_lstm,365,287.05702,1.98536,0.0471,0.18842,tidak signifikan
+2025,SAH_4c_n8,exp_pred_lstm,365,69.65325,1.72893,0.08382,0.18934,tidak signifikan
+2025,SAH_4b_n57,bek_pred_lstm,365,-750.52383,-2.841,0.0045,0.02698,*
+2025,SAH_4b_n57,exp_pred_lstm,365,-967.92761,-3.05489,0.00225,0.01576,*
+2026,SAH_4a_n54,bek_pred_lstm,336,-970.2502,-3.63884,0.00027,0.00219,**
+2026,SAH_4a_n54,exp_pred_lstm,336,-332.63149,-2.01252,0.04417,0.17666,tidak signifikan
+2026,SAH_4c_n21,bek_pred_lstm,336,-519.76981,-3.16949,0.00153,0.01069,*
+2026,SAH_4c_n21,exp_pred_lstm,336,117.84889,1.71423,0.08649,0.18934,tidak signifikan
+2026,SAH_4b_n57,bek_pred_lstm,336,-972.78881,-3.96955,7e-05,0.00079,***
+2026,SAH_4b_n57,exp_pred_lstm,336,-335.17011,-2.23886,0.02516,0.12582,tidak signifikan

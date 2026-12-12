@@ -1,0 +1,25 @@
+{
+  "tanggal": "2026-12-10",
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "aturan": "untuk RF dan XGB masing-masing, strategi (satu_model / h_model) dengan RMSE validasi 2022 (ensemble) lebih kecil menjadi konfigurasi UTAMA",
+  "rmse_val_2022": {
+    "rf_satu": 159.17510694612264,
+    "rf_h": 158.26309832608055,
+    "xgb_satu": 158.17241791195585,
+    "xgb_h": 158.07415238553688,
+    "lstm": 156.503078808813
+  },
+  "utama": {
+    "rf": "rf_h",
+    "xgb": "xgb_h",
+    "lstm": "lstm"
+  },
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "quick": false
+}

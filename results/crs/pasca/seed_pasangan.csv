@@ -1,0 +1,4 @@
+pasangan,selisih_ensemble,selisih_seed42,min,maks,%_pasangan_a_lebih_buruk,n_pasangan
+lstm − rf_h,-2.706,-2.333,-3.607,-1.794,0.0,25
+lstm − xgb_h,-2.125,-1.75,-3.047,-1.233,0.0,25
+xgb_h − rf_h,-0.581,-0.583,-0.732,-0.39,0.0,25

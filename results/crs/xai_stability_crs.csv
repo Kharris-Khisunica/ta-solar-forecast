@@ -1,0 +1,7 @@
+,rf|fitur|SHAP|std_bootstrap,rf|fitur|LIME|std_bootstrap,xgb|fitur|SHAP|std_bootstrap,xgb|fitur|LIME|std_bootstrap,xgb|kelompok|SHAP|std_bootstrap,xgb|kelompok|SHAP_distribusi|std_bootstrap,xgb|kelompok|LIME|std_bootstrap,rf|kelompok|SHAP|std_bootstrap,rf|kelompok|SHAP_distribusi|std_bootstrap,rf|kelompok|LIME|std_bootstrap,lstm|kelompok|SHAP|std_bootstrap,lstm|kelompok|SHAP_distribusi|std_bootstrap,lstm|kelompok|LIME|std_bootstrap,lstm|kanal|GradientExplainer|std_bootstrap,rf|fitur|LIME|std_antar_seed,xgb|fitur|LIME|std_antar_seed,xgb|kelompok|LIME|std_antar_seed,rf|kelompok|LIME|std_antar_seed,lstm|kelompok|LIME|std_antar_seed
+nwp_radiasi,0.032,0.0,0.071,0.137,0.15,0.487,0.171,0.162,0.414,0.184,0.0,0.455,0.0,0.495,0.0,0.0,0.0,0.0,0.0
+nwp_awan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+klimatologi,0.137,0.0,0.171,0.0,0.403,0.484,0.384,0.308,0.415,0.343,0.089,0.0,0.089,0.0,0.0,0.0,0.0,0.0,0.0
+lag_observasi,0.137,0.0,0.171,0.0,0.403,0.484,0.384,0.308,0.415,0.343,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+geometri_waktu,0.032,0.0,0.071,0.137,0.15,0.487,0.171,0.162,0.414,0.184,0.089,0.455,0.089,0.495,0.0,0.0,0.0,0.0,0.0
+termodinamika,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

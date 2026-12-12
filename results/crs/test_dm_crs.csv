@@ -1,0 +1,41 @@
+mask,famili,model,vs,n_hari,mean_diff,DM,p,p_holm,signifikansi
+valid,utama,rf,xgb,1096,145.96,1.478,0.13952,0.13952,tidak signifikan
+valid,utama,rf,lstm,1096,779.1,4.733,0.0,1e-05,***
+valid,utama,xgb,lstm,1096,633.15,3.71,0.00021,0.00041,***
+valid,utama,rf,clim,1096,-5628.11,-7.742,0.0,0.0,***
+valid,utama,rf,persist,1096,-19385.98,-16.9,0.0,0.0,***
+valid,utama,rf,gfs_raw,1096,-18515.76,-15.222,0.0,0.0,***
+valid,utama,rf,mos,1096,-5672.21,-7.246,0.0,0.0,***
+valid,utama,xgb,clim,1096,-5774.07,-8.622,0.0,0.0,***
+valid,utama,xgb,persist,1096,-19531.94,-16.794,0.0,0.0,***
+valid,utama,xgb,gfs_raw,1096,-18661.72,-15.13,0.0,0.0,***
+valid,utama,xgb,mos,1096,-5818.17,-8.008,0.0,0.0,***
+valid,utama,lstm,clim,1096,-6407.21,-8.711,0.0,0.0,***
+valid,utama,lstm,persist,1096,-20165.09,-17.354,0.0,0.0,***
+valid,utama,lstm,gfs_raw,1096,-19294.87,-16.127,0.0,0.0,***
+valid,utama,lstm,mos,1096,-6451.32,-8.15,0.0,0.0,***
+all,utama,rf,xgb,1096,155.4,1.643,0.10028,0.10028,tidak signifikan
+all,utama,rf,lstm,1096,747.13,4.759,0.0,1e-05,***
+all,utama,xgb,lstm,1096,591.73,3.617,0.0003,0.0006,***
+all,utama,rf,clim,1096,-5452.71,-7.778,0.0,0.0,***
+all,utama,rf,persist,1096,-18513.99,-16.849,0.0,0.0,***
+all,utama,rf,gfs_raw,1096,-17596.71,-15.14,0.0,0.0,***
+all,utama,rf,mos,1096,-5337.25,-7.188,0.0,0.0,***
+all,utama,xgb,clim,1096,-5608.11,-8.674,0.0,0.0,***
+all,utama,xgb,persist,1096,-18669.4,-16.734,0.0,0.0,***
+all,utama,xgb,gfs_raw,1096,-17752.12,-15.066,0.0,0.0,***
+all,utama,xgb,mos,1096,-5492.66,-7.984,0.0,0.0,***
+all,utama,lstm,clim,1096,-6199.84,-8.751,0.0,0.0,***
+all,utama,lstm,persist,1096,-19261.13,-17.3,0.0,0.0,***
+all,utama,lstm,gfs_raw,1096,-18343.85,-16.057,0.0,0.0,***
+all,utama,lstm,mos,1096,-6084.39,-8.117,0.0,0.0,***
+valid,sekunder,rf_h,rf_satu,1096,-356.59,-2.903,0.0037,0.01849,*
+valid,sekunder,xgb_h,xgb_satu,1096,-297.68,-1.62,0.10515,0.21029,tidak signifikan
+valid,sekunder,rf_pendek,rf,1096,309.64,2.198,0.02797,0.09716,tidak signifikan
+valid,sekunder,xgb_pendek,xgb,1096,264.24,2.253,0.02429,0.09716,tidak signifikan
+valid,sekunder,lstm_pendek,lstm,1096,234.35,1.469,0.14178,0.21029,tidak signifikan
+all,sekunder,rf_h,rf_satu,1096,-363.01,-3.093,0.00198,0.0099,**
+all,sekunder,xgb_h,xgb_satu,1096,-313.04,-1.754,0.07935,0.15871,tidak signifikan
+all,sekunder,rf_pendek,rf,1096,295.06,2.153,0.03133,0.09398,tidak signifikan
+all,sekunder,xgb_pendek,xgb,1096,260.48,2.282,0.02248,0.08991,tidak signifikan
+all,sekunder,lstm_pendek,lstm,1096,220.42,1.419,0.15594,0.15871,tidak signifikan

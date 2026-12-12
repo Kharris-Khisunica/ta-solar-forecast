@@ -1,0 +1,17 @@
+mask,target,fitur_fisika,clipping,n,RMSE,nRMSE_%,MBE,pelanggaran_siang_%,pelanggaran_semua_jam_%
+valid,ghi,nofis,noclip,11780,152.352,32.636,-36.24,1.732,53.581
+valid,ghi,nofis,clip,11780,152.35,32.636,-36.254,1.732,53.581
+valid,ghi,fis,noclip,11780,152.131,32.588,-36.574,0.951,53.053
+valid,ghi,fis,clip,11780,152.125,32.587,-36.617,0.951,53.053
+valid,kc,nofis,noclip,11780,152.42,32.65,-37.642,0.0,0.0
+valid,kc,nofis,clip,11780,152.42,32.65,-37.642,0.0,0.0
+valid,kc,fis,noclip,11780,150.663,32.274,-33.366,0.0,0.0
+valid,kc,fis,clip,11780,150.663,32.274,-33.366,0.0,0.0
+all,ghi,nofis,noclip,12413,149.026,33.182,-34.323,1.732,53.581
+all,ghi,nofis,clip,12413,149.008,33.178,-34.465,1.732,53.581
+all,ghi,fis,noclip,12413,148.799,33.132,-35.102,0.951,53.053
+all,ghi,fis,clip,12413,148.79,33.129,-35.177,0.951,53.053
+all,kc,nofis,noclip,12413,149.049,33.187,-36.507,0.0,0.0
+all,kc,nofis,clip,12413,149.049,33.187,-36.507,0.0,0.0
+all,kc,fis,noclip,12413,147.351,32.809,-32.43,0.0,0.0
+all,kc,fis,clip,12413,147.351,32.809,-32.43,0.0,0.0

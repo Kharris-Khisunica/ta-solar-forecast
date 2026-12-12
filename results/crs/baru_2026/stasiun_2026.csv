@@ -1,0 +1,8 @@
+model,RMSE_vs_CAMS,RMSE_vs_stasiun,MBE_vs_stasiun,peringkat_stasiun
+pred_clim,176.144,190.751,118.198,1
+pred_persist,191.699,261.639,168.726,6
+pred_gfs_raw,219.434,328.399,248.5,7
+pred_mos,170.154,207.179,139.437,4
+pred_rf,144.806,203.711,142.503,2
+pred_xgb,144.201,204.775,145.885,3
+pred_lstm,140.525,211.314,155.709,5

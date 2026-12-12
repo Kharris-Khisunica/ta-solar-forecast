@@ -1,0 +1,60 @@
+{
+  "waktu": "2026-12-10T23:57:13.143559+07:00",
+  "quick": false,
+  "ablasi_uji_RMSE": {
+    "ghi__nofis__noclip": 152.35,
+    "ghi__nofis__clip": 152.35,
+    "ghi__fis__noclip": 152.13,
+    "ghi__fis__clip": 152.12,
+    "kc__nofis__noclip": 152.42,
+    "kc__nofis__clip": 152.42,
+    "kc__fis__noclip": 150.66,
+    "kc__fis__clip": 150.66
+  },
+  "bias_uji_MBE": {
+    "clim": -29.43,
+    "persist": 0.49,
+    "gfs_raw": 43.35,
+    "mos": -34.9,
+    "rf": -35.22,
+    "xgb": -33.48,
+    "lstm": -21.94
+  },
+  "bias_uji_%MSE_dari_bias": {
+    "clim": 3.1,
+    "persist": 0.0,
+    "gfs_raw": 4.6,
+    "mos": 4.3,
+    "rf": 5.5,
+    "xgb": 5.0,
+    "lstm": 2.2
+  },
+  "seed_rmse_uji_mean": {
+    "lstm": 147.82,
+    "rf_h": 150.29,
+    "rf_satu": 151.59,
+    "xgb_h": 149.73,
+    "xgb_satu": 150.89
+  },
+  "seed_rmse_uji_std": {
+    "lstm": 0.64,
+    "rf_h": 0.07,
+    "rf_satu": 0.1,
+    "xgb_h": 0.07,
+    "xgb_satu": 0.15
+  },
+  "xai_rho_antar_tahun_min": {
+    "lstm": 1.0,
+    "rf": 1.0,
+    "xgb": 1.0
+  },
+  "kurva_belajar": {
+    "clim": -3.32,
+    "mos": -1.76,
+    "rf": -1.57,
+    "xgb": -2.64,
+    "lstm": -1.38,
+    "lstm − rf": 0.19,
+    "lstm − xgb": 1.26
+  }
+}

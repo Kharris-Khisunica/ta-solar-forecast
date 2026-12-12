@@ -1,0 +1,15 @@
+mask,vs_target,vs_fitur_fisika,vs_clipping,n_hari,mean_diff,DM,p,p_holm,signifikansi
+valid,ghi,nofis,noclip,1096,-523.41172,-3.48476,0.00049,0.00246,**
+valid,ghi,nofis,clip,1096,-522.99221,-3.48117,0.0005,0.00246,**
+valid,ghi,fis,noclip,1096,-442.76609,-3.48067,0.0005,0.00246,**
+valid,ghi,fis,clip,1096,-441.10167,-3.46677,0.00053,0.00246,**
+valid,kc,nofis,noclip,1096,-525.91496,-3.9982,6e-05,0.00045,***
+valid,kc,nofis,clip,1096,-525.91496,-3.9982,6e-05,0.00045,***
+valid,kc,fis,noclip,1096,0.0,0.0,1.0,1.0,tidak signifikan
+all,ghi,nofis,noclip,1096,-505.52179,-3.52937,0.00042,0.00171,**
+all,ghi,nofis,clip,1096,-499.9389,-3.49012,0.00048,0.00171,**
+all,ghi,fis,noclip,1096,-434.46426,-3.58086,0.00034,0.00171,**
+all,ghi,fis,clip,1096,-431.74412,-3.55649,0.00038,0.00171,**
+all,kc,nofis,noclip,1096,-486.37115,-3.9548,8e-05,0.00054,***
+all,kc,nofis,clip,1096,-486.37115,-3.9548,8e-05,0.00054,***
+all,kc,fis,noclip,1096,0.0,0.0,1.0,1.0,tidak signifikan

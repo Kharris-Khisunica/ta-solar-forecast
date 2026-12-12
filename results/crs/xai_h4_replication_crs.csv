@@ -1,0 +1,25 @@
+model,tingkat,metode,pembanding,rho,rho_ci_low,rho_ci_high,jaccard_top3,jaccard_top3_median_boot,n_crs,n_nsrdb,ci_low,ci_high,n_kelompok
+xgb,fitur,SHAP,NSRDB uji 2020,0.8857,0.7714,0.8857,1.0,1.0,200.0,200.0,,,
+xgb,fitur,LIME,NSRDB uji 2020,0.7714,0.7714,0.7714,1.0,1.0,200.0,200.0,,,
+rf,fitur,SHAP,NSRDB uji 2020,0.8857,0.7714,0.8857,1.0,1.0,200.0,200.0,,,
+rf,fitur,LIME,NSRDB uji 2020,0.7714,0.7714,0.7714,1.0,1.0,200.0,200.0,,,
+xgb,kelompok,SHAP,NSRDB uji 2020,0.7714,0.7143,0.8286,1.0,1.0,200.0,200.0,,,
+xgb,kelompok,LIME,NSRDB uji 2020,0.7714,0.7143,0.8286,1.0,1.0,200.0,200.0,,,
+rf,kelompok,SHAP,NSRDB uji 2020,0.7143,0.6,0.7714,1.0,1.0,200.0,200.0,,,
+rf,kelompok,LIME,NSRDB uji 2020,0.7143,0.4857,0.7729,1.0,1.0,200.0,200.0,,,
+lstm,kelompok,SHAP,NSRDB uji 2020,0.6571,0.4857,0.6571,1.0,1.0,200.0,200.0,,,
+lstm,kelompok,LIME,NSRDB uji 2020,0.6571,0.4857,0.6571,1.0,1.0,200.0,200.0,,,
+rf,fitur,SHAP,a priori,-0.4857,,,,,,,-0.4857,-0.4857,6.0
+rf,fitur,LIME,a priori,-0.2571,,,,,,,-0.2571,-0.2571,6.0
+xgb,fitur,SHAP,a priori,-0.4857,,,,,,,-0.4857,-0.4286,6.0
+xgb,fitur,LIME,a priori,-0.2571,,,,,,,-0.2571,-0.2571,6.0
+xgb,kelompok,SHAP,a priori,-0.4286,,,,,,,-0.4857,-0.4286,6.0
+xgb,kelompok,SHAP_distribusi,a priori,-0.4857,,,,,,,-0.4857,-0.2,6.0
+xgb,kelompok,LIME,a priori,-0.4286,,,,,,,-0.4857,-0.2571,6.0
+rf,kelompok,SHAP,a priori,-0.4286,,,,,,,-0.4857,-0.2571,6.0
+rf,kelompok,SHAP_distribusi,a priori,-0.4857,,,,,,,-0.4857,-0.2571,6.0
+rf,kelompok,LIME,a priori,-0.4286,,,,,,,-0.4857,-0.2,6.0
+lstm,kelompok,SHAP,a priori,-0.6,,,,,,,-0.6,-0.6,6.0
+lstm,kelompok,SHAP_distribusi,a priori,-0.2571,,,,,,,-0.4857,-0.2571,6.0
+lstm,kelompok,LIME,a priori,-0.6,,,,,,,-0.6,-0.6,6.0
+lstm,kanal,GradientExplainer,a priori,-0.2571,,,,,,,-0.4857,-0.2571,6.0

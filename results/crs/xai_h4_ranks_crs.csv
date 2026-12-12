@@ -1,0 +1,7 @@
+,a_priori,xgb|fitur|SHAP|NSRDB,xgb|fitur|SHAP|CRS,xgb|fitur|LIME|NSRDB,xgb|fitur|LIME|CRS,rf|fitur|SHAP|NSRDB,rf|fitur|SHAP|CRS,rf|fitur|LIME|NSRDB,rf|fitur|LIME|CRS,xgb|kelompok|SHAP|NSRDB,xgb|kelompok|SHAP|CRS,xgb|kelompok|LIME|NSRDB,xgb|kelompok|LIME|CRS,rf|kelompok|SHAP|NSRDB,rf|kelompok|SHAP|CRS,rf|kelompok|LIME|NSRDB,rf|kelompok|LIME|CRS,lstm|kelompok|SHAP|NSRDB,lstm|kelompok|SHAP|CRS,lstm|kelompok|LIME|NSRDB,lstm|kelompok|LIME|CRS
+nwp_radiasi,1,2.0,3.0,2.0,2.0,2.0,3.0,2.0,2.0,2.0,3.0,2.0,3.0,2.0,3.0,2.0,3.0,6.0,4.0,6.0,4.0
+nwp_awan,2,5.0,4.0,6.0,4.0,5.0,4.0,6.0,4.0,6.0,4.0,6.0,4.0,6.0,4.0,6.0,4.0,5.0,6.0,5.0,6.0
+klimatologi,3,6.0,6.0,4.0,6.0,6.0,6.0,4.0,6.0,4.0,5.0,4.0,5.0,5.0,5.0,5.0,5.0,3.0,2.0,3.0,2.0
+lag_observasi,4,4.0,5.0,5.0,5.0,4.0,5.0,5.0,5.0,5.0,6.0,5.0,6.0,4.0,6.0,4.0,6.0,4.0,5.0,4.0,5.0
+geometri_waktu,5,3.0,2.0,3.0,3.0,3.0,2.0,3.0,3.0,3.0,2.0,3.0,2.0,3.0,2.0,3.0,2.0,1.0,3.0,1.0,3.0
+termodinamika,6,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,2.0,1.0,2.0,1.0

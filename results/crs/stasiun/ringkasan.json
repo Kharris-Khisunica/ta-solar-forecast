@@ -1,0 +1,44 @@
+{
+  "jam_bersama_2016_2020": 10697,
+  "aturan_baca": {
+    "GHI": "NSRDB lebih dekat ke stasiun",
+    "k_c": "NSRDB lebih dekat ke stasiun"
+  },
+  "r_ghi": {
+    "cams": 0.862,
+    "nsrdb": 0.8809
+  },
+  "cRMSE_ghi": {
+    "cams": 128.6,
+    "nsrdb": 114.9
+  },
+  "MBE_ghi": {
+    "cams": 97.7,
+    "nsrdb": 112.3
+  },
+  "r_kc": {
+    "cams": 0.7052,
+    "nsrdb": 0.7145
+  },
+  "skala_cerah_2016_2020": 0.91,
+  "skala_cerah_2023_2025": 0.861,
+  "jam_uji_2023_2025": 7550,
+  "RMSE_vs_stasiun": {
+    "pred_clim": 218.5,
+    "pred_persist": 272.0,
+    "pred_gfs_raw": 301.0,
+    "pred_mos": 210.9,
+    "pred_rf": 213.1,
+    "pred_xgb": 210.6,
+    "pred_lstm": 220.7
+  },
+  "peringkat_stasiun": {
+    "pred_clim": 4,
+    "pred_persist": 6,
+    "pred_gfs_raw": 7,
+    "pred_mos": 2,
+    "pred_rf": 3,
+    "pred_xgb": 1,
+    "pred_lstm": 5
+  }
+}
