@@ -1,0 +1,133 @@
+{
+  "waktu": "2026-12-12T17:54:37.175999+07:00",
+  "quick": false,
+  "spec_md5": "aa744b658cf2ee43323fae67180ad78d",
+  "status": "analisis tambahan pasca-hasil (uji 2023–2025 dibuka di nb 13, 2026 di nb 17)",
+  "utama": {
+    "rf": "rf_h",
+    "xgb": "xgb_h",
+    "lstm": "lstm"
+  },
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "periode": [
+    "val_2022",
+    "uji_2023_2025",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "A_clip_beku_uji": {
+    "rf": {
+      "ΔRMSE": "+0.00 [+0.00; +0.00]",
+      "ΔMBE": "+0.00 [+0.00; +0.00]",
+      "baris_diubah": 0,
+      "pelanggaran_siang_%": 0.0
+    },
+    "xgb": {
+      "ΔRMSE": "+0.00 [+0.00; +0.00]",
+      "ΔMBE": "+0.00 [+0.00; +0.00]",
+      "baris_diubah": 0,
+      "pelanggaran_siang_%": 0.0
+    },
+    "lstm": {
+      "ΔRMSE": "+0.00 [+0.00; +0.00]",
+      "ΔMBE": "+0.00 [+0.00; +0.00]",
+      "baris_diubah": 0,
+      "pelanggaran_siang_%": 0.0
+    }
+  },
+  "B_uji": {
+    "rf": {
+      "RMSE_kc_clip": 150.27,
+      "RMSE_ghi_clip": 151.14,
+      "Δtarget_RMSE": "+0.87 [+0.54; +1.21]*",
+      "Δtarget_MBE": "-1.07 [-1.49; -0.65]*",
+      "Δclip_GHI_RMSE": "+0.00 [+0.00; +0.00]",
+      "pelanggaran_GHI_siang_%": 0.0,
+      "pelanggaran_GHI_semua_jam_%": 2.828
+    },
+    "xgb": {
+      "RMSE_kc_clip": 149.69,
+      "RMSE_ghi_clip": 151.22,
+      "Δtarget_RMSE": "+1.53 [+1.12; +1.96]*",
+      "Δtarget_MBE": "-1.95 [-2.53; -1.34]*",
+      "Δclip_GHI_RMSE": "+0.00 [+0.00; +0.00]",
+      "pelanggaran_GHI_siang_%": 0.0,
+      "pelanggaran_GHI_semua_jam_%": 3.345
+    },
+    "lstm": {
+      "RMSE_kc_clip": 147.56,
+      "RMSE_ghi_clip": 147.38,
+      "Δtarget_RMSE": "-0.19 [-0.93; +0.55]",
+      "Δtarget_MBE": "+1.93 [+1.19; +2.76]*",
+      "Δclip_GHI_RMSE": "-0.01 [-0.02; -0.01]*",
+      "pelanggaran_GHI_siang_%": 1.506,
+      "pelanggaran_GHI_semua_jam_%": 52.794
+    }
+  },
+  "dm_signifikan": [
+    {
+      "famili": "B1_utama",
+      "periode": "uji_2023_2025",
+      "a": "kc_clip_rf",
+      "b": "ghi_clip_rf",
+      "DM": -4.092938926869199,
+      "p_holm": 8.51879872260135e-05
+    },
+    {
+      "famili": "B1_utama",
+      "periode": "uji_2023_2025",
+      "a": "kc_clip_xgb",
+      "b": "ghi_clip_xgb",
+      "DM": -5.324957572962553,
+      "p_holm": 3.0292981673810964e-07
+    },
+    {
+      "famili": "B2_utama",
+      "periode": "uji_2023_2025",
+      "a": "ghi_clip_lstm",
+      "b": "ghi_noclip_lstm",
+      "DM": -3.4219773150381974,
+      "p_holm": 0.0018650250060856129
+    },
+    {
+      "famili": "B1_per_tahun",
+      "periode": "2024",
+      "a": "kc_clip_rf",
+      "b": "ghi_clip_rf",
+      "DM": -2.9204671456439844,
+      "p_holm": 0.03315455978303526
+    },
+    {
+      "famili": "B1_per_tahun",
+      "periode": "2024",
+      "a": "kc_clip_xgb",
+      "b": "ghi_clip_xgb",
+      "DM": -3.9555348950506977,
+      "p_holm": 0.000916363203863189
+    },
+    {
+      "famili": "B1_per_tahun",
+      "periode": "2025",
+      "a": "kc_clip_rf",
+      "b": "ghi_clip_rf",
+      "DM": -2.936867621002728,
+      "p_holm": 0.03315455978303526
+    },
+    {
+      "famili": "B1_per_tahun",
+      "periode": "2025",
+      "a": "kc_clip_xgb",
+      "b": "ghi_clip_xgb",
+      "DM": -3.6462188876782666,
+      "p_holm": 0.0029274004220920225
+    }
+  ]
+}

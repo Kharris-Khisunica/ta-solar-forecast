@@ -1,0 +1,56 @@
+periode,skema,model,acuan,n_hari,mean_diff,DM,p,famili,p_holm,signifikansi
+2023,r3,rf,bek,365,414.77004,1.73067,0.08351,per_tahun,1.0,tidak signifikan
+2023,r3,rf,exp,365,710.13529,3.52253,0.00043,per_tahun,0.01325,*
+2023,r3,xgb,bek,365,759.10572,2.86948,0.00411,per_tahun,0.11101,tidak signifikan
+2023,r3,xgb,exp,365,933.37287,3.9329,8e-05,per_tahun,0.00294,**
+2023,r3,lstm,bek,365,767.78525,2.73074,0.00632,per_tahun,0.1643,tidak signifikan
+2023,r3,lstm,exp,365,13.31143,0.06968,0.94445,per_tahun,1.0,tidak signifikan
+2023,r60,rf,bek,365,7719.80976,4.06809,5e-05,per_tahun,0.00171,**
+2023,r60,rf,exp,365,8015.17501,4.28645,2e-05,per_tahun,0.00069,***
+2023,r60,xgb,bek,365,3580.94112,2.4822,0.01306,per_tahun,0.31338,tidak signifikan
+2023,r60,xgb,exp,365,3755.20828,2.62402,0.00869,per_tahun,0.21724,tidak signifikan
+2023,r3,lstm,exp4b,365,613.98175,2.29231,0.02189,per_tahun,0.45965,tidak signifikan
+2024,r3,rf,bek,366,-795.73332,-2.21386,0.02684,per_tahun,0.48309,tidak signifikan
+2024,r3,rf,exp,366,-150.7465,-0.61036,0.54162,per_tahun,1.0,tidak signifikan
+2024,r3,xgb,bek,366,-485.53578,-1.52002,0.12851,per_tahun,1.0,tidak signifikan
+2024,r3,xgb,exp,366,101.45311,0.48881,0.62497,per_tahun,1.0,tidak signifikan
+2024,r3,lstm,bek,366,549.57647,1.87741,0.06046,per_tahun,0.90692,tidak signifikan
+2024,r3,lstm,exp,366,-612.97525,-2.25809,0.02394,per_tahun,0.47879,tidak signifikan
+2024,r60,rf,bek,366,8508.58295,4.3096,2e-05,per_tahun,0.00064,***
+2024,r60,rf,exp,366,9153.56977,4.77135,0.0,per_tahun,8e-05,***
+2024,r60,xgb,bek,366,3698.45396,3.87483,0.00011,per_tahun,0.00363,**
+2024,r60,xgb,exp,366,4285.44285,4.77733,0.0,per_tahun,8e-05,***
+2024,r3,lstm,exp4b,366,269.66349,0.9715,0.3313,per_tahun,1.0,tidak signifikan
+2025,r3,rf,bek,365,-2108.38014,-3.74762,0.00018,per_tahun,0.00589,**
+2025,r3,rf,exp,365,-791.82727,-2.24589,0.02471,per_tahun,0.47879,tidak signifikan
+2025,r3,xgb,bek,365,-1697.61572,-3.33918,0.00084,per_tahun,0.02521,*
+2025,r3,xgb,exp,365,-666.0672,-2.14115,0.03226,per_tahun,0.54846,tidak signifikan
+2025,r3,lstm,bek,365,-828.09347,-1.82133,0.06856,per_tahun,0.95979,tidak signifikan
+2025,r3,lstm,exp,365,-1045.65428,-2.43516,0.01489,per_tahun,0.32747,tidak signifikan
+2025,r60,rf,bek,365,4027.69288,2.97822,0.0029,per_tahun,0.08118,tidak signifikan
+2025,r60,rf,exp,365,5344.24575,4.34931,1e-05,per_tahun,0.00055,***
+2025,r60,xgb,bek,365,1961.4901,2.46011,0.01389,per_tahun,0.31946,tidak signifikan
+2025,r60,xgb,exp,365,2993.03862,4.41907,1e-05,per_tahun,0.00041,***
+2025,r3,lstm,exp4b,365,-76.69991,-0.19505,0.84536,per_tahun,1.0,tidak signifikan
+2026,r3,rf,bek,336,-1083.43653,-1.96123,0.04985,per_tahun,0.79764,tidak signifikan
+2026,r3,rf,exp,336,31.48305,0.09666,0.92299,per_tahun,1.0,tidak signifikan
+2026,r3,xgb,bek,336,-855.79482,-1.64072,0.10086,per_tahun,1.0,tidak signifikan
+2026,r3,xgb,exp,336,10.76221,0.0327,0.97392,per_tahun,1.0,tidak signifikan
+2026,r3,lstm,bek,336,-342.36299,-0.77101,0.4407,per_tahun,1.0,tidak signifikan
+2026,r3,lstm,exp,336,295.57537,0.79719,0.42534,per_tahun,1.0,tidak signifikan
+2026,r60,rf,bek,336,6279.018,3.62702,0.00029,per_tahun,0.00917,**
+2026,r60,rf,exp,336,7393.93757,4.48019,1e-05,per_tahun,0.00031,***
+2026,r60,xgb,bek,336,3166.32644,3.05293,0.00227,per_tahun,0.06572,tidak signifikan
+2026,r60,xgb,exp,336,4032.88347,4.21316,3e-05,per_tahun,0.00093,***
+2026,r3,lstm,exp4b,336,629.92014,1.62591,0.10397,per_tahun,1.0,tidak signifikan
+2023–2026,r3,rf,bek,1432,-889.27427,-3.76262,0.00017,gabungan,0.00118,**
+2023–2026,r3,rf,exp,1432,-51.96403,-0.34476,0.73027,gabungan,1.0,tidak signifikan
+2023–2026,r3,xgb,bek,1432,-564.11264,-2.5783,0.00993,gabungan,0.05957,tidak signifikan
+2023–2026,r3,xgb,exp,1432,96.58835,0.66878,0.50363,gabungan,1.0,tidak signifikan
+2023–2026,r3,lstm,bek,1432,44.76154,0.22705,0.82039,gabungan,1.0,tidak signifikan
+2023–2026,r3,lstm,exp,1432,-350.44746,-2.02349,0.04302,gabungan,0.19414,tidak signifikan
+2023–2026,r60,rf,bek,1432,6642.26947,6.92739,0.0,gabungan,0.0,***
+2023–2026,r60,rf,exp,1432,7479.57971,8.08172,0.0,gabungan,0.0,***
+2023–2026,r60,xgb,bek,1432,3100.91287,5.32847,0.0,gabungan,0.0,***
+2023–2026,r60,xgb,exp,1432,3761.61386,6.78551,0.0,gabungan,0.0,***
+2023–2026,r3,lstm,exp4b,1432,353.6717,2.066,0.03883,gabungan,0.19414,tidak signifikan

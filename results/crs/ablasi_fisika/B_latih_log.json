@@ -1,0 +1,67 @@
+{
+  "ghi_rf_h|42": {
+    "detik": 28.4,
+    "model_jam": 12
+  },
+  "ghi_rf_h|1": {
+    "detik": 17.2,
+    "model_jam": 12
+  },
+  "ghi_rf_h|2": {
+    "detik": 19.4,
+    "model_jam": 12
+  },
+  "ghi_rf_h|3": {
+    "detik": 18.3,
+    "model_jam": 12
+  },
+  "ghi_rf_h|4": {
+    "detik": 17.5,
+    "model_jam": 12
+  },
+  "ghi_xgb_h|42": {
+    "detik": 3.3,
+    "model_jam": 12
+  },
+  "ghi_xgb_h|1": {
+    "detik": 2.9,
+    "model_jam": 12
+  },
+  "ghi_xgb_h|2": {
+    "detik": 2.6,
+    "model_jam": 12
+  },
+  "ghi_xgb_h|3": {
+    "detik": 5.2,
+    "model_jam": 12
+  },
+  "ghi_xgb_h|4": {
+    "detik": 5.3,
+    "model_jam": 12
+  },
+  "ghi_lstm|42": {
+    "detik": 41.1,
+    "epoch": 34,
+    "n_star": 22
+  },
+  "ghi_lstm|1": {
+    "detik": 35.4,
+    "epoch": 42,
+    "n_star": 30
+  },
+  "ghi_lstm|2": {
+    "detik": 22.4,
+    "epoch": 26,
+    "n_star": 14
+  },
+  "ghi_lstm|3": {
+    "detik": 23.7,
+    "epoch": 24,
+    "n_star": 12
+  },
+  "ghi_lstm|4": {
+    "detik": 31.7,
+    "epoch": 36,
+    "n_star": 24
+  }
+}

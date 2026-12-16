@@ -1,0 +1,16 @@
+periode,famili,a,b,identik,n_hari,mean_diff,DM,p,p_holm,signifikansi
+uji_2023_2025,A_utama,kc_clip_rf,kc_noclip_rf,True,1096,0.0,0.0,1.0,1.0,identik
+uji_2023_2025,A_utama,kc_clip_xgb,kc_noclip_xgb,True,1096,0.0,0.0,1.0,1.0,identik
+uji_2023_2025,A_utama,kc_clip_lstm,kc_noclip_lstm,True,1096,0.0,0.0,1.0,1.0,identik
+2023,A_per_tahun,kc_clip_rf,kc_noclip_rf,True,365,0.0,0.0,1.0,1.0,identik
+2023,A_per_tahun,kc_clip_xgb,kc_noclip_xgb,True,365,0.0,0.0,1.0,1.0,identik
+2023,A_per_tahun,kc_clip_lstm,kc_noclip_lstm,True,365,0.0,0.0,1.0,1.0,identik
+2024,A_per_tahun,kc_clip_rf,kc_noclip_rf,True,366,0.0,0.0,1.0,1.0,identik
+2024,A_per_tahun,kc_clip_xgb,kc_noclip_xgb,True,366,0.0,0.0,1.0,1.0,identik
+2024,A_per_tahun,kc_clip_lstm,kc_noclip_lstm,True,366,0.0,0.0,1.0,1.0,identik
+2025,A_per_tahun,kc_clip_rf,kc_noclip_rf,True,365,0.0,0.0,1.0,1.0,identik
+2025,A_per_tahun,kc_clip_xgb,kc_noclip_xgb,True,365,0.0,0.0,1.0,1.0,identik
+2025,A_per_tahun,kc_clip_lstm,kc_noclip_lstm,True,365,0.0,0.0,1.0,1.0,identik
+2026,A_per_tahun,kc_clip_rf,kc_noclip_rf,True,336,0.0,0.0,1.0,1.0,identik
+2026,A_per_tahun,kc_clip_xgb,kc_noclip_xgb,True,336,0.0,0.0,1.0,1.0,identik
+2026,A_per_tahun,kc_clip_lstm,kc_noclip_lstm,False,336,-0.42259,-1.05976,0.28925,1.0,tidak signifikan

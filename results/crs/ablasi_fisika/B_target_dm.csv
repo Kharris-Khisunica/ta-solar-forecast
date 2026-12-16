@@ -1,0 +1,31 @@
+periode,famili,a,b,identik,n_hari,mean_diff,DM,p,p_holm,signifikansi
+uji_2023_2025,B1_utama,kc_clip_rf,ghi_clip_rf,False,1096,-255.57349,-4.09294,4e-05,9e-05,***
+uji_2023_2025,B1_utama,kc_clip_xgb,ghi_clip_xgb,False,1096,-450.50313,-5.32496,0.0,0.0,***
+uji_2023_2025,B1_utama,kc_clip_lstm,ghi_clip_lstm,False,1096,33.00157,0.2665,0.78986,0.78986,tidak signifikan
+uji_2023_2025,B2_utama,ghi_clip_rf,ghi_noclip_rf,True,1096,0.0,0.0,1.0,1.0,identik
+uji_2023_2025,B2_utama,ghi_clip_xgb,ghi_noclip_xgb,True,1096,0.0,0.0,1.0,1.0,identik
+uji_2023_2025,B2_utama,ghi_clip_lstm,ghi_noclip_lstm,False,1096,-3.28074,-3.42198,0.00062,0.00187,**
+2023,B1_per_tahun,kc_clip_rf,ghi_clip_rf,False,365,-126.05443,-1.36944,0.17086,0.8543,tidak signifikan
+2023,B1_per_tahun,kc_clip_xgb,ghi_clip_xgb,False,365,-290.23301,-2.11808,0.03417,0.23918,tidak signifikan
+2023,B1_per_tahun,kc_clip_lstm,ghi_clip_lstm,False,365,35.12362,0.16081,0.87224,1.0,tidak signifikan
+2023,B2_per_tahun,ghi_clip_rf,ghi_noclip_rf,True,365,0.0,0.0,1.0,1.0,identik
+2023,B2_per_tahun,ghi_clip_xgb,ghi_noclip_xgb,True,365,0.0,0.0,1.0,1.0,identik
+2023,B2_per_tahun,ghi_clip_lstm,ghi_noclip_lstm,False,365,-6.81174,-2.68649,0.00722,0.08665,tidak signifikan
+2024,B1_per_tahun,kc_clip_rf,ghi_clip_rf,False,366,-288.07826,-2.92047,0.0035,0.03315,*
+2024,B1_per_tahun,kc_clip_xgb,ghi_clip_xgb,False,366,-554.01013,-3.95553,8e-05,0.00092,***
+2024,B1_per_tahun,kc_clip_lstm,ghi_clip_lstm,False,366,-146.00907,-0.75357,0.45111,1.0,tidak signifikan
+2024,B2_per_tahun,ghi_clip_rf,ghi_noclip_rf,True,366,0.0,0.0,1.0,1.0,identik
+2024,B2_per_tahun,ghi_clip_xgb,ghi_noclip_xgb,True,366,0.0,0.0,1.0,1.0,identik
+2024,B2_per_tahun,ghi_clip_lstm,ghi_noclip_lstm,False,366,-1.7705,-2.58563,0.00972,0.10692,tidak signifikan
+2025,B1_per_tahun,kc_clip_rf,ghi_clip_rf,False,365,-352.49873,-2.93687,0.00332,0.03315,*
+2025,B1_per_tahun,kc_clip_xgb,ghi_clip_xgb,False,365,-506.98268,-3.64622,0.00027,0.00293,**
+2025,B1_per_tahun,kc_clip_lstm,ghi_clip_lstm,False,365,210.3806,0.97691,0.32861,1.0,tidak signifikan
+2025,B2_per_tahun,ghi_clip_rf,ghi_noclip_rf,True,365,0.0,0.0,1.0,1.0,identik
+2025,B2_per_tahun,ghi_clip_xgb,ghi_noclip_xgb,True,365,0.0,0.0,1.0,1.0,identik
+2025,B2_per_tahun,ghi_clip_lstm,ghi_noclip_lstm,False,365,-1.26412,-1.76912,0.07687,0.69186,tidak signifikan
+2026,B1_per_tahun,kc_clip_rf,ghi_clip_rf,False,336,-235.48146,-2.05444,0.03993,0.2396,tidak signifikan
+2026,B1_per_tahun,kc_clip_xgb,ghi_clip_xgb,False,336,-383.68049,-2.64887,0.00808,0.06461,tidak signifikan
+2026,B1_per_tahun,kc_clip_lstm,ghi_clip_lstm,False,336,-57.73053,-0.26995,0.7872,1.0,tidak signifikan
+2026,B2_per_tahun,ghi_clip_rf,ghi_noclip_rf,True,336,0.0,0.0,1.0,1.0,identik
+2026,B2_per_tahun,ghi_clip_xgb,ghi_noclip_xgb,True,336,0.0,0.0,1.0,1.0,identik
+2026,B2_per_tahun,ghi_clip_lstm,ghi_noclip_lstm,False,336,-16.1066,-2.20329,0.02757,0.27574,tidak signifikan
