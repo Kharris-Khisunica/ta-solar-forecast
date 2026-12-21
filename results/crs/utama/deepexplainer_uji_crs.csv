@@ -1,0 +1,6 @@
+seed,uji_aditivitas,peringatan_shap,galat_maks_jumlah_atribusi,sinyal_rata2_abs_fx_minus_Ef
+42,gagal (AssertionError),unrecognized nn.Module: LSTM,0.07096019329693637,0.1024552434682846
+1,gagal (AssertionError),unrecognized nn.Module: LSTM,0.04386669464985174,0.08601761609315872
+2,gagal (AssertionError),unrecognized nn.Module: LSTM,0.03888203373413088,0.09685975313186646
+3,gagal (AssertionError),unrecognized nn.Module: LSTM,0.04052947715937821,0.1009063571691513
+4,gagal (AssertionError),unrecognized nn.Module: LSTM,0.033646104336360005,0.09865307807922363

@@ -1,0 +1,8 @@
+,xgb,rf,lstm
+nwp_radiasi,4.0,4.0,9.0
+nwp_awan,4.0,4.0,16.0
+klimatologi,4.0,4.0,1.0
+lag_observasi,4.0,4.0,1.0
+geometri_waktu,9.0,9.0,4.0
+termodinamika,25.0,25.0,25.0
+jumlah,50.0,50.0,56.0

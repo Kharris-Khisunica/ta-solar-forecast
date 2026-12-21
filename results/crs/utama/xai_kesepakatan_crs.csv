@@ -1,0 +1,11 @@
+model,tingkat,pembanding,jaccard_top3,rho
+xgb,fitur,SHAP vs LIME,1.0,0.943
+rf,fitur,SHAP vs LIME,1.0,0.943
+xgb,kelompok,SHAP vs LIME,1.0,1.0
+rf,kelompok,SHAP vs LIME,1.0,1.0
+lstm,kelompok,SHAP vs LIME,1.0,1.0
+xgb,kelompok,rata-rata vs distribusi,1.0,0.943
+rf,kelompok,rata-rata vs distribusi,1.0,0.943
+lstm,kelompok,rata-rata vs distribusi,0.5,0.886
+lstm,kelompok,GradientExplainer vs SHAP,0.5,0.886
+lstm,kelompok,GradientExplainer vs SHAP_distribusi,1.0,1.0
