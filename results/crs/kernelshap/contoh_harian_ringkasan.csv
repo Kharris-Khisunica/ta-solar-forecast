@@ -1,0 +1,10 @@
+model,hari,tanggal,kc_observasi,kc_prediksi,kc_titik_awal,paling_menurunkan,paling_menaikkan
+Random Forest,cerah,09-04-2023,0.9503,0.8089,0.7352,Klimatologi k_c (-0.002),PWAT (+0.028)
+Random Forest,sedang,14-02-2025,0.6187,0.5892,0.7024,PWAT (-0.049),Riwayat k_c (+0.008)
+Random Forest,berawan,10-04-2023,0.6282,0.8083,0.7352,Awan total GFS (-0.005),PWAT (+0.024)
+XGBoost,cerah,09-04-2023,0.9503,0.8012,0.7336,Klimatologi k_c (-0.002),PWAT (+0.028)
+XGBoost,sedang,14-02-2025,0.6187,0.5893,0.7044,PWAT (-0.051),Riwayat k_c (+0.006)
+XGBoost,berawan,10-04-2023,0.6282,0.8051,0.7336,Awan total GFS (-0.006),PWAT (+0.026)
+LSTM,cerah,09-04-2023,0.9503,0.85,0.7596,Klimatologi k_c (-0.008),Hari dalam tahun (+0.051)
+LSTM,sedang,14-02-2025,0.6187,0.6269,0.7284,PWAT (-0.062),Hari dalam tahun (+0.048)
+LSTM,berawan,10-04-2023,0.6282,0.8449,0.7596,Awan total GFS (-0.008),Hari dalam tahun (+0.057)

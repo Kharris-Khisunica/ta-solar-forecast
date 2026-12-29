@@ -1,0 +1,11 @@
+model,fitur,porsi,rho_nilai_vs_shap,ci_bawah,ci_atas,shap_rata2_nilai_rendah,shap_rata2_nilai_tinggi,n_rendah,n_tinggi,n_kosong,arah
+Random Forest,gfs_pwat_atm1,0.243,-0.9144,-0.9382,-0.8739,0.0625,-0.0589,48,90,0,berlawanan
+Random Forest,gfs_kc_nwp_3x3,0.0948,0.8694,0.8174,0.9071,-0.024,0.0232,81,52,0,searah
+Random Forest,gfs_rh_2m,0.088,-0.8307,-0.8704,-0.7767,0.0166,-0.022,46,106,0,berlawanan
+Random Forest,kc_clim,0.0628,0.7969,0.7565,0.829,-0.0135,0.0153,71,61,0,searah
+Random Forest,ghi_extra,0.0463,-0.7881,-0.8235,-0.7403,0.0108,-0.0102,62,74,0,berlawanan
+XGBoost,gfs_pwat_atm1,0.287,-0.9098,-0.9385,-0.8664,0.0639,-0.0603,48,90,0,berlawanan
+XGBoost,gfs_kc_nwp_3x3,0.1032,0.847,0.7879,0.8881,-0.0212,0.0221,81,52,0,searah
+XGBoost,gfs_rh_2m,0.076,-0.8262,-0.8653,-0.7696,0.0115,-0.0166,46,106,0,berlawanan
+XGBoost,kc_clim,0.063,0.7819,0.7385,0.8162,-0.0114,0.013,71,61,0,searah
+XGBoost,doy_sin,0.0516,0.548,0.426,0.6532,-0.0064,0.0075,62,66,0,searah
