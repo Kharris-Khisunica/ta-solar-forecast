@@ -1,0 +1,22 @@
+{
+  "k_min_baru": 40,
+  "k_min_lama": 50,
+  "kriteria": {
+    "nrmse_maks": 0.1,
+    "absmbe_frac_maks": 0.02,
+    "absmbe_jam_maks": 15.0,
+    "n_jam_min": 30
+  },
+  "k_lolos": [
+    50,
+    45,
+    40
+  ],
+  "kumpulan": {
+    "2026_penuh": 123,
+    "JanApr_thn_lain_penuh": 3020
+  },
+  "n_pola_teramati": 995,
+  "ditetapkan": "2026-12-26T14:22:00.168892+07:00",
+  "catatan": "ditetapkan sebelum galat model 2026 vs stasiun dilihat"
+}

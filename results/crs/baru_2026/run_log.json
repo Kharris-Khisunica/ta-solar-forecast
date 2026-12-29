@@ -18,5 +18,15 @@
     "hari": 342,
     "jam_valid": 3555,
     "quick": false
+  },
+  {
+    "waktu_run": "2026-12-26T14:12:05.814041+07:00",
+    "periode": [
+      "2026-01-01",
+      "2026-12-08"
+    ],
+    "hari": 342,
+    "jam_valid": 3555,
+    "quick": false
   }
 ]

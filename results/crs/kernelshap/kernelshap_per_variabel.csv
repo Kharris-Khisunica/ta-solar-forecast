@@ -1,0 +1,43 @@
+model,variabel,kelompok,rata2_abs_kc,porsi,ci_bawah,ci_atas,peringkat,peringkat_bawah,peringkat_atas
+rf,Radiasi GFS (3×3),nwp_radiasi,0.02344,0.13104,0.12014,0.14221,2,2.0,2.0
+rf,Radiasi GFS (titik),nwp_radiasi,0.00704,0.03933,0.03289,0.04588,10,9.0,10.0
+rf,Awan total GFS,nwp_awan,0.00898,0.05022,0.04476,0.0559,8,7.0,9.0
+rf,Awan rendah GFS,nwp_awan,0.00401,0.02242,0.01819,0.02709,12,11.0,13.0
+rf,Awan menengah GFS,nwp_awan,0.00405,0.02262,0.01937,0.02594,11,11.0,12.0
+rf,Awan tinggi GFS,nwp_awan,0.00261,0.01459,0.0127,0.01664,14,13.0,14.0
+rf,Klimatologi k_c,klimatologi,0.01002,0.056,0.04782,0.06413,7,6.0,8.0
+rf,Riwayat k_c,lag_observasi,0.01095,0.06122,0.05367,0.06943,6,6.0,7.0
+rf,Hari dalam tahun,geometri_waktu,0.01298,0.07258,0.06487,0.08068,5,5.0,5.0
+rf,Geometri matahari,geometri_waktu,0.01919,0.1073,0.09552,0.11933,3,3.0,3.0
+rf,PWAT,termodinamika,0.04947,0.27657,0.26182,0.29118,1,1.0,1.0
+rf,Kelembapan 2 m,termodinamika,0.01554,0.08687,0.07941,0.09486,4,4.0,4.0
+rf,Suhu 2 m,termodinamika,0.00753,0.04209,0.03609,0.0481,9,8.0,10.0
+rf,CAPE,termodinamika,0.00307,0.01715,0.01421,0.0204,13,12.0,14.0
+xgb,Radiasi GFS (3×3),nwp_radiasi,0.0217,0.13483,0.12409,0.14626,2,2.0,2.0
+xgb,Radiasi GFS (titik),nwp_radiasi,0.00434,0.027,0.02143,0.03303,11,10.0,12.0
+xgb,Awan total GFS,nwp_awan,0.00828,0.05147,0.04634,0.05685,8,7.0,8.0
+xgb,Awan rendah GFS,nwp_awan,0.00446,0.02775,0.02177,0.03452,10,10.0,12.0
+xgb,Awan menengah GFS,nwp_awan,0.00345,0.02145,0.0182,0.02488,12,10.0,13.0
+xgb,Awan tinggi GFS,nwp_awan,0.00212,0.01316,0.01125,0.01513,14,14.0,14.0
+xgb,Klimatologi k_c,klimatologi,0.00944,0.05864,0.05024,0.06731,7,6.0,8.0
+xgb,Riwayat k_c,lag_observasi,0.00969,0.06022,0.05245,0.06863,6,6.0,8.0
+xgb,Hari dalam tahun,geometri_waktu,0.01215,0.07548,0.0671,0.08469,5,4.0,5.0
+xgb,Geometri matahari,geometri_waktu,0.01509,0.09377,0.08368,0.10401,3,3.0,4.0
+xgb,PWAT,termodinamika,0.04816,0.29927,0.28247,0.31634,1,1.0,1.0
+xgb,Kelembapan 2 m,termodinamika,0.0126,0.07831,0.07108,0.0858,4,4.0,5.0
+xgb,Suhu 2 m,termodinamika,0.0065,0.04042,0.03437,0.04651,9,9.0,9.0
+xgb,CAPE,termodinamika,0.00294,0.01824,0.01504,0.02176,13,12.0,13.0
+lstm,Radiasi GFS (3×3),nwp_radiasi,0.04133,0.1566,0.14308,0.16934,3,2.0,3.0
+lstm,Radiasi GFS (titik),nwp_radiasi,0.01086,0.04116,0.0372,0.04504,6,6.0,7.0
+lstm,Awan total GFS,nwp_awan,0.00986,0.03736,0.03494,0.03999,8,6.0,9.0
+lstm,Awan rendah GFS,nwp_awan,0.00937,0.03549,0.03082,0.04046,9,7.0,10.0
+lstm,Awan menengah GFS,nwp_awan,0.0082,0.03106,0.02584,0.03641,10,9.0,10.0
+lstm,Awan tinggi GFS,nwp_awan,0.00506,0.01917,0.01689,0.02162,11,11.0,12.0
+lstm,Klimatologi k_c,klimatologi,0.04356,0.16502,0.14918,0.18035,2,2.0,3.0
+lstm,Riwayat k_c,lag_observasi,0.00349,0.01321,0.01148,0.01496,14,13.0,14.0
+lstm,Hari dalam tahun,geometri_waktu,0.03096,0.11731,0.10618,0.12858,4,4.0,4.0
+lstm,Geometri matahari,geometri_waktu,0.00457,0.01733,0.01536,0.01925,12,11.0,12.0
+lstm,PWAT,termodinamika,0.06921,0.2622,0.24749,0.27687,1,1.0,1.0
+lstm,Kelembapan 2 m,termodinamika,0.01358,0.05145,0.04813,0.0549,5,5.0,5.0
+lstm,Suhu 2 m,termodinamika,0.01005,0.03807,0.03416,0.04199,7,6.0,9.0
+lstm,CAPE,termodinamika,0.00384,0.01456,0.01296,0.01624,13,13.0,14.0

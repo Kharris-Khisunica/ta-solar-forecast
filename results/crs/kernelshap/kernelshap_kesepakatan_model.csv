@@ -1,0 +1,4 @@
+pasangan,rho_peringkat,variabel_sama_di_5_teratas
+rf vs xgb,0.9868131868131869,5
+rf vs lstm,0.5340659340659341,4
+xgb vs lstm,0.5252747252747253,4

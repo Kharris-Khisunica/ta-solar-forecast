@@ -1,0 +1,181 @@
+aturan,periode,loss,model,vs,n_hari,mean_diff,DM,p,p_holm,sig
+lama_n≥50,semua,RMSE,rf,xgb,99,-386.29977,-0.68745,0.4918,1.0,tidak signifikan
+lama_n≥50,semua,RMSE,rf,lstm,99,-3336.28092,-4.21423,3e-05,0.00025,***
+lama_n≥50,semua,RMSE,xgb,lstm,99,-2949.98114,-3.10625,0.00189,0.01516,*
+lama_n≥50,semua,RMSE,rf,clim,99,2189.12225,0.54006,0.58915,1.0,tidak signifikan
+lama_n≥50,semua,RMSE,rf,persist,99,-26052.41705,-4.51635,1e-05,8e-05,***
+lama_n≥50,semua,RMSE,rf,gfs_raw,99,-51194.33779,-6.99924,0.0,0.0,***
+lama_n≥50,semua,RMSE,rf,mos,99,-1512.5161,-0.42732,0.66914,1.0,tidak signifikan
+lama_n≥50,semua,RMSE,xgb,clim,99,2575.42203,0.71447,0.47493,1.0,tidak signifikan
+lama_n≥50,semua,RMSE,xgb,persist,99,-25666.11727,-4.36987,1e-05,0.00014,***
+lama_n≥50,semua,RMSE,xgb,gfs_raw,99,-50808.03801,-6.94877,0.0,0.0,***
+lama_n≥50,semua,RMSE,xgb,mos,99,-1126.21633,-0.36557,0.71469,1.0,tidak signifikan
+lama_n≥50,semua,RMSE,lstm,clim,99,5525.40317,1.35461,0.17554,1.0,tidak signifikan
+lama_n≥50,semua,RMSE,lstm,persist,99,-22716.13613,-3.74269,0.00018,0.00164,**
+lama_n≥50,semua,RMSE,lstm,gfs_raw,99,-47858.05687,-6.66658,0.0,0.0,***
+lama_n≥50,semua,RMSE,lstm,mos,99,1823.76481,0.50349,0.61462,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,rf,xgb,99,569.96786,2.49692,0.01253,0.11275,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,rf,lstm,99,1488.31109,1.90312,0.05702,0.4562,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,xgb,lstm,99,918.34323,1.15189,0.24936,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,rf,clim,99,180.30823,0.10751,0.91439,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,rf,persist,99,-19546.95215,-4.38857,1e-05,0.00013,***
+lama_n≥50,semua,RMSE_tanpa_bias,rf,gfs_raw,99,-27670.15728,-6.06032,0.0,0.0,***
+lama_n≥50,semua,RMSE_tanpa_bias,rf,mos,99,200.02244,0.1332,0.89403,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,xgb,clim,99,-389.65963,-0.25535,0.79845,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,xgb,persist,99,-20116.92001,-4.54196,1e-05,7e-05,***
+lama_n≥50,semua,RMSE_tanpa_bias,xgb,gfs_raw,99,-28240.12514,-6.22424,0.0,0.0,***
+lama_n≥50,semua,RMSE_tanpa_bias,xgb,mos,99,-369.94542,-0.27081,0.78653,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,lstm,clim,99,-1308.00286,-0.77382,0.43904,1.0,tidak signifikan
+lama_n≥50,semua,RMSE_tanpa_bias,lstm,persist,99,-21035.26324,-4.32198,2e-05,0.00015,***
+lama_n≥50,semua,RMSE_tanpa_bias,lstm,gfs_raw,99,-29158.46837,-6.41798,0.0,0.0,***
+lama_n≥50,semua,RMSE_tanpa_bias,lstm,mos,99,-1288.28865,-0.89857,0.36888,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,rf,xgb,51,-665.70278,-1.01129,0.31188,0.93564,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,rf,lstm,51,-4152.57674,-3.13446,0.00172,0.02066,*
+lama_n≥50,Jan–Apr,RMSE,xgb,lstm,51,-3486.87395,-2.63198,0.00849,0.08489,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,rf,clim,51,-5525.25511,-1.32873,0.18394,0.87555,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,rf,persist,51,-27260.0071,-2.7101,0.00673,0.07399,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,rf,gfs_raw,51,-34275.47085,-4.08818,4e-05,0.00065,***
+lama_n≥50,Jan–Apr,RMSE,rf,mos,51,-5065.04036,-1.98379,0.04728,0.28367,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,xgb,clim,51,-4859.55233,-1.35597,0.17511,0.87555,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,xgb,persist,51,-26594.30432,-2.56916,0.01019,0.09175,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,xgb,gfs_raw,51,-33609.76807,-3.93779,8e-05,0.00115,**
+lama_n≥50,Jan–Apr,RMSE,xgb,mos,51,-4399.33758,-2.08298,0.03725,0.26077,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,lstm,clim,51,-1372.67838,-0.33027,0.7412,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,lstm,persist,51,-23107.43036,-2.21883,0.0265,0.21199,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE,lstm,gfs_raw,51,-30122.89411,-3.80553,0.00014,0.00184,**
+lama_n≥50,Jan–Apr,RMSE,lstm,mos,51,-912.46363,-0.36666,0.71387,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,rf,xgb,51,190.62972,0.44202,0.65847,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,rf,lstm,51,632.06093,0.74997,0.45327,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,xgb,lstm,51,441.43122,0.47533,0.63455,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,rf,clim,51,-3023.57402,-1.22215,0.22165,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,rf,persist,51,-22593.5709,-2.56662,0.01027,0.12003,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,rf,gfs_raw,51,-25605.16183,-3.96783,7e-05,0.00094,***
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,rf,mos,51,-480.16002,-0.24265,0.80828,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,xgb,clim,51,-3214.20374,-1.51655,0.12938,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,xgb,persist,51,-22784.20062,-2.57573,0.01,0.12003,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,xgb,gfs_raw,51,-25795.79155,-4.03747,5e-05,0.00076,***
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,xgb,mos,51,-670.78974,-0.40121,0.68826,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,lstm,clim,51,-3655.63496,-1.33763,0.18102,1.0,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,lstm,persist,51,-23225.63183,-2.49007,0.01277,0.12772,tidak signifikan
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,lstm,gfs_raw,51,-26237.22276,-4.14602,3e-05,0.00051,***
+lama_n≥50,Jan–Apr,RMSE_tanpa_bias,lstm,mos,51,-1112.22096,-0.51149,0.60901,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,rf,xgb,48,-89.43407,-0.10479,0.91654,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,rf,lstm,48,-2468.96661,-2.93886,0.00329,0.02965,*
+lama_n≥50,Okt–Des,RMSE,xgb,lstm,48,-2379.53253,-1.85681,0.06334,0.38003,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,rf,clim,48,10385.6482,1.72083,0.08528,0.4264,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,rf,persist,48,-24769.35261,-4.67421,0.0,3e-05,***
+lama_n≥50,Okt–Des,RMSE,rf,gfs_raw,48,-69170.6339,-8.36747,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE,rf,mos,48,2262.04092,0.35613,0.72174,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,xgb,clim,48,10475.08228,1.95484,0.0506,0.35422,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,xgb,persist,48,-24679.91854,-4.84287,0.0,2e-05,***
+lama_n≥50,Okt–Des,RMSE,xgb,gfs_raw,48,-69081.19983,-8.74433,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE,xgb,mos,48,2351.475,0.41969,0.67472,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,lstm,clim,48,12854.61481,2.06813,0.03863,0.30902,tidak signifikan
+lama_n≥50,Okt–Des,RMSE,lstm,persist,48,-22300.38601,-3.78579,0.00015,0.00153,**
+lama_n≥50,Okt–Des,RMSE,lstm,gfs_raw,48,-66701.6673,-8.40353,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE,lstm,mos,48,4731.00753,0.72236,0.47007,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,rf,xgb,48,507.60783,1.88675,0.05919,0.47355,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,rf,lstm,48,257.52195,0.36242,0.71704,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,xgb,lstm,48,-250.08588,-0.35913,0.7195,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,rf,clim,48,-1166.85295,-0.46126,0.64462,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,rf,persist,48,-16011.85128,-5.23744,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,rf,gfs_raw,48,-24368.35809,-7.45725,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,rf,mos,48,-3113.41784,-1.76841,0.07699,0.47355,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,xgb,clim,48,-1674.46078,-0.71614,0.47391,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,xgb,persist,48,-16519.45911,-5.43519,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,xgb,gfs_raw,48,-24875.96592,-7.65788,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,xgb,mos,48,-3621.02567,-2.26663,0.02341,0.21072,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,lstm,clim,48,-1424.37491,-0.61616,0.53779,1.0,tidak signifikan
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,lstm,persist,48,-16269.37323,-5.3552,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,lstm,gfs_raw,48,-24625.88005,-7.18278,0.0,0.0,***
+lama_n≥50,Okt–Des,RMSE_tanpa_bias,lstm,mos,48,-3370.9398,-1.87179,0.06124,0.47355,tidak signifikan
+baru_n≥40,semua,RMSE,rf,xgb,133,-168.98037,-0.41211,0.68026,1.0,tidak signifikan
+baru_n≥40,semua,RMSE,rf,lstm,133,-3677.95733,-4.89622,0.0,1e-05,***
+baru_n≥40,semua,RMSE,xgb,lstm,133,-3508.97695,-4.51624,1e-05,5e-05,***
+baru_n≥40,semua,RMSE,rf,clim,133,2421.18854,0.69407,0.48764,1.0,tidak signifikan
+baru_n≥40,semua,RMSE,rf,persist,133,-29321.0703,-7.63192,0.0,0.0,***
+baru_n≥40,semua,RMSE,rf,gfs_raw,133,-50748.92203,-9.12755,0.0,0.0,***
+baru_n≥40,semua,RMSE,rf,mos,133,-2407.85123,-0.78295,0.43366,1.0,tidak signifikan
+baru_n≥40,semua,RMSE,xgb,clim,133,2590.16892,0.79596,0.42606,1.0,tidak signifikan
+baru_n≥40,semua,RMSE,xgb,persist,133,-29152.08993,-7.58859,0.0,0.0,***
+baru_n≥40,semua,RMSE,xgb,gfs_raw,133,-50579.94165,-9.31013,0.0,0.0,***
+baru_n≥40,semua,RMSE,xgb,mos,133,-2238.87085,-0.80712,0.4196,1.0,tidak signifikan
+baru_n≥40,semua,RMSE,lstm,clim,133,6099.14587,1.67472,0.09399,0.65792,tidak signifikan
+baru_n≥40,semua,RMSE,lstm,persist,133,-25643.11297,-6.22999,0.0,0.0,***
+baru_n≥40,semua,RMSE,lstm,gfs_raw,133,-47070.9647,-8.65758,0.0,0.0,***
+baru_n≥40,semua,RMSE,lstm,mos,133,1270.1061,0.39136,0.69553,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,rf,xgb,133,926.00467,3.03126,0.00244,0.02192,*
+baru_n≥40,semua,RMSE_tanpa_bias,rf,lstm,133,942.21659,1.72262,0.08496,0.67966,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,xgb,lstm,133,16.21192,0.02888,0.97696,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,rf,clim,133,-428.97972,-0.19093,0.84858,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,rf,persist,133,-22813.00448,-5.58476,0.0,0.0,***
+baru_n≥40,semua,RMSE_tanpa_bias,rf,gfs_raw,133,-25547.5286,-7.21172,0.0,0.0,***
+baru_n≥40,semua,RMSE_tanpa_bias,rf,mos,133,-975.59992,-0.57481,0.56542,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,xgb,clim,133,-1354.98439,-0.64752,0.5173,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,xgb,persist,133,-23739.00915,-5.67139,0.0,0.0,***
+baru_n≥40,semua,RMSE_tanpa_bias,xgb,gfs_raw,133,-26473.53327,-7.20997,0.0,0.0,***
+baru_n≥40,semua,RMSE_tanpa_bias,xgb,mos,133,-1901.6046,-1.2276,0.2196,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,lstm,clim,133,-1371.19631,-0.58019,0.56178,1.0,tidak signifikan
+baru_n≥40,semua,RMSE_tanpa_bias,lstm,persist,133,-23755.22107,-5.70397,0.0,0.0,***
+baru_n≥40,semua,RMSE_tanpa_bias,lstm,gfs_raw,133,-26489.74519,-7.43239,0.0,0.0,***
+baru_n≥40,semua,RMSE_tanpa_bias,lstm,mos,133,-1917.81652,-1.03546,0.30045,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,rf,xgb,85,-232.87805,-0.65284,0.51386,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,rf,lstm,85,-4268.29984,-4.39492,1e-05,9e-05,***
+baru_n≥40,Jan–Apr,RMSE,xgb,lstm,85,-4035.42179,-4.92893,0.0,1e-05,***
+baru_n≥40,Jan–Apr,RMSE,rf,clim,85,-2282.9712,-0.63874,0.52299,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,rf,persist,85,-32066.4859,-6.34844,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE,rf,gfs_raw,85,-40895.32652,-7.26603,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE,rf,mos,85,-5394.65896,-2.18627,0.0288,0.18493,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,xgb,clim,85,-2050.09315,-0.59203,0.55383,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,xgb,persist,85,-31833.60785,-6.20052,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE,xgb,gfs_raw,85,-40662.44847,-7.40243,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE,xgb,mos,85,-5161.78091,-2.22,0.02642,0.18493,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,lstm,clim,85,1985.32864,0.51838,0.60419,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE,lstm,persist,85,-27798.18606,-5.20942,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE,lstm,gfs_raw,85,-36627.02668,-6.95909,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE,lstm,mos,85,-1126.35912,-0.41882,0.67534,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,rf,xgb,85,711.75059,2.20385,0.02753,0.24781,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,rf,lstm,85,-118.26576,-0.19516,0.84526,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,xgb,lstm,85,-830.01635,-1.23748,0.21591,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,rf,clim,85,-2817.14777,-0.89223,0.37227,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,rf,persist,85,-27356.53326,-5.13829,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,rf,gfs_raw,85,-24059.30159,-5.70623,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,rf,mos,85,-2607.79572,-1.14254,0.25323,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,xgb,clim,85,-3528.89836,-1.17548,0.2398,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,xgb,persist,85,-28068.28385,-5.20472,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,xgb,gfs_raw,85,-24771.05218,-5.72893,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,xgb,mos,85,-3319.54631,-1.544,0.12259,0.98071,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,lstm,clim,85,-2698.88201,-0.82667,0.40843,1.0,tidak signifikan
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,lstm,persist,85,-27238.2675,-5.07223,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,lstm,gfs_raw,85,-23941.03583,-5.74447,0.0,0.0,***
+baru_n≥40,Jan–Apr,RMSE_tanpa_bias,lstm,mos,85,-2489.52996,-1.0178,0.30878,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,rf,xgb,48,-55.82823,-0.06553,0.94775,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,rf,lstm,48,-2632.55912,-3.0454,0.00232,0.02091,*
+baru_n≥40,Okt–Des,RMSE,xgb,lstm,48,-2576.73089,-1.9755,0.04821,0.30805,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,rf,clim,48,10751.47142,1.77901,0.07524,0.37619,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,rf,persist,48,-24459.39684,-4.66199,0.0,3e-05,***
+baru_n≥40,Okt–Des,RMSE,rf,gfs_raw,48,-68197.9974,-8.45908,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE,rf,mos,48,2881.28746,0.44644,0.65528,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,xgb,clim,48,10807.29965,2.01402,0.04401,0.30805,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,xgb,persist,48,-24403.56861,-4.85579,0.0,1e-05,***
+baru_n≥40,Okt–Des,RMSE,xgb,gfs_raw,48,-68142.16917,-8.84736,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE,xgb,mos,48,2937.1157,0.51369,0.60747,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,lstm,clim,48,13384.03055,2.14188,0.0322,0.25763,tidak signifikan
+baru_n≥40,Okt–Des,RMSE,lstm,persist,48,-21826.83772,-3.72338,0.0002,0.00197,**
+baru_n≥40,Okt–Des,RMSE,lstm,gfs_raw,48,-65565.43828,-8.36248,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE,lstm,mos,48,5513.84659,0.82202,0.41107,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,rf,xgb,48,526.9376,1.98362,0.0473,0.42568,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,rf,lstm,48,139.92361,0.1894,0.84978,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,xgb,lstm,48,-387.01399,-0.53257,0.59433,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,rf,clim,48,-934.52516,-0.37621,0.70676,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,rf,persist,48,-15435.41731,-5.00643,0.0,1e-05,***
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,rf,gfs_raw,48,-23712.06212,-7.30065,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,rf,mos,48,-2702.88235,-1.4622,0.14369,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,xgb,clim,48,-1461.46276,-0.63692,0.52418,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,xgb,persist,48,-15962.35491,-5.18581,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,xgb,gfs_raw,48,-24238.99971,-7.47004,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,xgb,mos,48,-3229.81995,-1.89616,0.05794,0.46351,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,lstm,clim,48,-1074.44877,-0.46805,0.63975,1.0,tidak signifikan
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,lstm,persist,48,-15575.34092,-5.01614,0.0,1e-05,***
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,lstm,gfs_raw,48,-23851.98573,-6.91547,0.0,0.0,***
+baru_n≥40,Okt–Des,RMSE_tanpa_bias,lstm,mos,48,-2842.80596,-1.4481,0.14759,1.0,tidak signifikan

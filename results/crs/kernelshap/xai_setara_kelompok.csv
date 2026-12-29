@@ -1,0 +1,9 @@
+,porsi,porsi,porsi,porsi,porsi,porsi,peringkat,peringkat,peringkat,peringkat,peringkat,peringkat
+,SHAP,SHAP,SHAP,LIME,LIME,LIME,SHAP,SHAP,SHAP,LIME,LIME,LIME
+,RF,XGBoost,LSTM,RF,XGBoost,LSTM,RF,XGBoost,LSTM,RF,XGBoost,LSTM
+nwp_radiasi,0.178,0.169,0.151,0.175,0.167,0.148,3,3,3,3,3,3
+nwp_awan,0.095,0.101,0.056,0.097,0.103,0.058,4,4,5,4,4,5
+klimatologi,0.06,0.063,0.21,0.06,0.063,0.21,6,6,2,6,6,2
+lag_observasi,0.065,0.065,0.017,0.065,0.064,0.017,5,5,6,5,5,6
+geometri_waktu,0.187,0.173,0.144,0.188,0.174,0.145,2,2,4,2,2,4
+termodinamika,0.415,0.429,0.422,0.414,0.428,0.422,1,1,1,1,1,1
